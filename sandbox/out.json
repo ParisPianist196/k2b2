@@ -1,0 +1,569 @@
+{
+  "patterns": {
+    "600": {
+      "comments_count": 1,
+      "created_at": "2007/04/05 19:23:43 -0400",
+      "currency": "USD",
+      "difficulty_average": 3.9642857142857144,
+      "difficulty_count": 28,
+      "downloadable": false,
+      "favorites_count": 303,
+      "free": false,
+      "gauge": 25.0,
+      "gauge_divisor": 4,
+      "gauge_pattern": "Stockinette stitch",
+      "gauge_repeats": null,
+      "generally_available": "2005/04/01 00:00:00 -0500",
+      "has_uk_terminology": false,
+      "has_us_terminology": false,
+      "id": 600,
+      "name": "Argyle Cardigan",
+      "pdf_url": "",
+      "permalink": "argyle-cardigan",
+      "price": null,
+      "projects_count": 86,
+      "published": null,
+      "queued_projects_count": 41,
+      "rating_average": 3.9642857142857144,
+      "rating_count": 28,
+      "row_gauge": 34.0,
+      "updated_at": "2018/11/07 08:55:26 -0500",
+      "url": "",
+      "yardage": 548,
+      "yardage_max": 822,
+      "yarn_list_type": null,
+      "personal_attributes": null,
+      "sizes_available": "0-3 months (3-6 mo., 6-9 mo., 9-12 mo., 12-24 mo.)",
+      "product_id": null,
+      "unlisted_product_ids": null,
+      "currency_symbol": "$",
+      "ravelry_download": false,
+      "download_location": null,
+      "pdf_in_library": false,
+      "volumes_in_library": null,
+      "gauge_description": "25 stitches and 34 rows = 4 inches in Stockinette stitch",
+      "yarn_weight_description": "Sport (12 wpi)",
+      "yardage_description": "548 - 822 yards",
+      "pattern_needle_sizes": [
+        {
+          "id": 3,
+          "us": "3 ",
+          "metric": 3.25,
+          "us_steel": "0",
+          "crochet": false,
+          "knitting": true,
+          "hook": "D",
+          "name": "US 3  - 3.25 mm",
+          "pretty_metric": "3.25"
+        },
+        {
+          "id": 20,
+          "us": "2½",
+          "metric": 3.0,
+          "us_steel": null,
+          "crochet": false,
+          "knitting": true,
+          "hook": null,
+          "name": "US 2½ - 3.0 mm",
+          "pretty_metric": "3"
+        }
+      ],
+      "notes_html": "\n<p>A cute baby cardigan with ribbed edging, button enclosure, and argyle detailing at the bottom of the sweater.<br /> <br /><br /> <br />Additional supplies: Small amounts of white and Indigo yarn, 6 or 7 buttons.</p>\n",
+      "notes": "A cute baby cardigan with ribbed edging, button enclosure, and argyle detailing at the bottom of the sweater.<br />\r\n<br />\r\nAdditional supplies: Small amounts of white and Indigo yarn, 6 or 7 buttons.",
+      "languages": [
+        {
+          "code": "en",
+          "id": 1,
+          "name": "English",
+          "permalink": "en",
+          "short_name": "English",
+          "universal": false
+        }
+      ],
+      "packs": [
+        {
+          "id": 12632,
+          "primary_pack_id": null,
+          "project_id": null,
+          "skeins": null,
+          "stash_id": null,
+          "total_grams": null,
+          "total_meters": null,
+          "total_ounces": null,
+          "total_yards": null,
+          "yarn_id": 3217,
+          "yarn_name": "Debbie Bliss Baby Cashmerino",
+          "yarn_weight": {
+            "crochet_gauge": null,
+            "id": 10,
+            "knit_gauge": "24-26",
+            "max_gauge": null,
+            "min_gauge": null,
+            "name": "Sport",
+            "ply": "5",
+            "wpi": "12"
+          },
+          "colorway": null,
+          "shop_name": null,
+          "yarn": {
+            "permalink": "debbie-bliss-baby-cashmerino",
+            "id": 3217,
+            "name": "Baby Cashmerino",
+            "yarn_company_name": "Debbie Bliss",
+            "yarn_company_id": 2
+          },
+          "quantity_description": null,
+          "personal_name": "",
+          "dye_lot": null,
+          "color_family_id": null,
+          "grams_per_skein": 50,
+          "yards_per_skein": 137.0,
+          "meters_per_skein": 125.3,
+          "ounces_per_skein": 1.76,
+          "prefer_metric_weight": true,
+          "prefer_metric_length": false,
+          "shop_id": null,
+          "thread_size": null,
+          "purchased_date": null
+        }
+      ],
+      "printings": [
+        {
+          "created_at": "2007/11/27 01:14:50 -0500",
+          "id": 3592,
+          "pattern_id": 600,
+          "pattern_not_available": false,
+          "primary_source": true,
+          "pattern_source": {
+            "amazon_rating": null,
+            "amazon_url": "https://www.amazon.com/Special-Knits-Gorgeous-Handknits-Toddlers/dp/157076302X?SubscriptionId=AKIAIVR5RCD3ZTXIG7RA&tag=ravelry-20&linkCode=xm2&camp=2025&creative=165953&creativeASIN=157076302X",
+            "author": "Debbie Bliss",
+            "id": 295,
+            "list_price": "$26.95",
+            "name": "Special Knits: 22 Gorgeous Handknits for Babies and Toddlers",
+            "out_of_print": false,
+            "pattern_source_type_id": 1,
+            "patterns_count": 22,
+            "permalink": "special-knits-22-gorgeous-handknits-for-babies-and-toddlers",
+            "price": null,
+            "shelf_image_path": "http://images4.ravelry.com/uploads/nobody/94720/51p_2bejp5wll_shelved.jpg",
+            "url": "",
+            "pattern_source_type": {
+              "id": 1,
+              "name": "Book",
+              "requires_url": false,
+              "long_name": "Book",
+              "can_add_to_library": true
+            }
+          }
+        }
+      ],
+      "yarn_weight": {
+        "crochet_gauge": null,
+        "id": 10,
+        "knit_gauge": "24-26",
+        "max_gauge": null,
+        "min_gauge": null,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      },
+      "craft": { "id": 2, "name": "Knitting", "permalink": "knitting" },
+      "pattern_categories": [
+        {
+          "id": 304,
+          "name": "Cardigan",
+          "permalink": "cardigan",
+          "parent": {
+            "id": 319,
+            "name": "Sweater",
+            "permalink": "sweater",
+            "parent": {
+              "id": 302,
+              "name": "Clothing",
+              "permalink": "clothing",
+              "parent": {
+                "id": 301,
+                "name": "Categories",
+                "permalink": "categories"
+              }
+            }
+          }
+        }
+      ],
+      "pattern_attributes": [
+        { "id": 3, "permalink": "unisex" },
+        { "id": 4, "permalink": "baby" },
+        { "id": 7, "permalink": "toddler" },
+        { "id": 64, "permalink": "ribbed" },
+        { "id": 86, "permalink": "seamed" },
+        { "id": 117, "permalink": "long-sleeve" },
+        { "id": 181, "permalink": "stranded" },
+        { "id": 190, "permalink": "buttonholes" },
+        { "id": 265, "permalink": "chart" },
+        { "id": 267, "permalink": "written-pattern" },
+        { "id": 285, "permalink": "worked-flat" }
+      ],
+      "pattern_author": {
+        "crochet_pattern_count": 27,
+        "favorites_count": 4063,
+        "id": 16,
+        "knitting_pattern_count": 2436,
+        "name": "Debbie Bliss",
+        "patterns_count": 2463,
+        "permalink": "debbie-bliss",
+        "notes": "Debbie Bliss has her own yarn line made up of beautiful classics in her signature palette. She is also the most published knitwear designer, with over 35 books, 20 booklets and her own magazine. She was also recently awarded with an MBE in the Queen's 2015 Birthday Honours List for her services to hand knitting and the craft industry.",
+        "notes_html": "\n<p>Debbie Bliss has her own yarn line made up of beautiful classics in her signature palette. She is also the most published knitwear designer, with over 35 books, 20 booklets and her own magazine. She was also recently awarded with an MBE in the Queen’s 2015 Birthday Honours List for her services to hand knitting and the craft industry.</p>\n",
+        "users": [
+          {
+            "fave_curse": "",
+            "first_name": "Debbie",
+            "id": 755817,
+            "location": "London, Greater London, United Kingdom",
+            "username": "DebbieBliss",
+            "tiny_photo_url": "https://avatars-d.ravelrycache.com/DebbieBliss/376375163/debbie_web_headshot__tiny.jpg",
+            "small_photo_url": "https://avatars-d.ravelrycache.com/DebbieBliss/376375163/debbie_web_headshot__small.jpg",
+            "photo_url": "https://avatars-d.ravelrycache.com/DebbieBliss/376375163/debbie_web_headshot__large.jpg",
+            "large_photo_url": "https://avatars-d.ravelrycache.com/DebbieBliss/376375163/debbie_web_headshot__xlarge.jpg",
+            "about_me": "",
+            "about_me_html": null,
+            "profile_country_code": "GB",
+            "user_sites": [],
+            "fave_colors": ""
+          }
+        ]
+      },
+      "photos": [
+        {
+          "id": 657899,
+          "sort_order": 1,
+          "user_id": 975,
+          "x_offset": -63,
+          "y_offset": 0,
+          "square_url": "https://images4-h.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_square.jpg",
+          "medium_url": "https://images4-h.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_medium.jpg",
+          "thumbnail_url": "https://images4-g.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_thumbnail.jpg",
+          "small_url": "https://images4-h.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_small.jpg",
+          "flickr_url": "http://www.flickr.com/photos/57409166@N00/119324017",
+          "shelved_url": "https://images4-h.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_shelved.jpg",
+          "medium2_url": "https://images4-a.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_medium2.jpg",
+          "small2_url": "https://images4-h.ravelrycache.com/uploads/annypurls/564079538/119324017_f15d25e534_z_small2.jpg",
+          "caption": null,
+          "caption_html": null,
+          "copyright_holder": null,
+          "aspect_ratio": 1.3333333333333333
+        },
+        {
+          "id": 17328748,
+          "sort_order": 2,
+          "user_id": 74551,
+          "x_offset": -31,
+          "y_offset": -12,
+          "square_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096_s.jpg",
+          "medium_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096.jpg",
+          "thumbnail_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096_t.jpg",
+          "small_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096_m.jpg",
+          "flickr_url": "http://www.flickr.com/photos/26033532@N02/2936298096",
+          "shelved_url": null,
+          "medium2_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096.jpg",
+          "small2_url": "https://images4-h.ravelrycache.com/flickr/2/9/3/2936298096/2936298096_n.jpg",
+          "caption": null,
+          "caption_html": null,
+          "copyright_holder": null,
+          "aspect_ratio": 1.3333333333333333
+        },
+        {
+          "id": 24370,
+          "sort_order": 3,
+          "user_id": 52,
+          "x_offset": -68,
+          "y_offset": 1,
+          "square_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_square.jpg",
+          "medium_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_medium.jpg",
+          "thumbnail_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_thumbnail.jpg",
+          "small_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_small.jpg",
+          "flickr_url": "http://www.flickr.com/photos/48527722@N00/447698728",
+          "shelved_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_shelved.jpg",
+          "medium2_url": "https://images4-a.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_medium2.jpg",
+          "small2_url": "https://images4-g.ravelrycache.com/uploads/elinor/561367483/447698728_ebe3cf7fdf_z_small2.jpg",
+          "caption": null,
+          "caption_html": null,
+          "copyright_holder": null,
+          "aspect_ratio": 1.5037593984962405
+        }
+      ],
+      "pattern_type": {
+        "clothing": true,
+        "id": 5,
+        "name": "Baby",
+        "permalink": "baby"
+      }
+    },
+    "601": {
+      "comments_count": 0,
+      "created_at": "2007/04/05 19:32:19 -0400",
+      "currency": "USD",
+      "difficulty_average": 0,
+      "difficulty_count": null,
+      "downloadable": false,
+      "favorites_count": 8,
+      "free": false,
+      "gauge": 22.0,
+      "gauge_divisor": 4,
+      "gauge_pattern": "stocking stitch (jersey) on 5mm needles",
+      "gauge_repeats": null,
+      "generally_available": "2005/03/01 00:00:00 -0500",
+      "has_uk_terminology": false,
+      "has_us_terminology": false,
+      "id": 601,
+      "name": "08 - Débardeur #426-T4-370",
+      "pdf_url": "",
+      "permalink": "08---debardeur-426-t4-370",
+      "price": null,
+      "projects_count": 1,
+      "published": null,
+      "queued_projects_count": 1,
+      "rating_average": 0,
+      "rating_count": null,
+      "row_gauge": 29.0,
+      "updated_at": "2018/11/05 15:13:27 -0500",
+      "url": "",
+      "yardage": 225,
+      "yardage_max": 451,
+      "yarn_list_type": null,
+      "personal_attributes": null,
+      "sizes_available": "3, 6, 12, 18, 24 mois",
+      "product_id": null,
+      "unlisted_product_ids": null,
+      "currency_symbol": "$",
+      "ravelry_download": false,
+      "download_location": null,
+      "pdf_in_library": false,
+      "volumes_in_library": null,
+      "gauge_description": "22 stitches and 29 rows = 4 inches in stocking stitch (jersey) on 5mm needles",
+      "yarn_weight_description": "Aran (8 wpi)",
+      "yardage_description": "225 - 451 yards",
+      "pattern_needle_sizes": [
+        {
+          "id": 7,
+          "us": "7 ",
+          "metric": 4.5,
+          "us_steel": null,
+          "crochet": false,
+          "knitting": true,
+          "hook": null,
+          "name": "US 7  - 4.5 mm",
+          "pretty_metric": "4.5"
+        },
+        {
+          "id": 8,
+          "us": "8 ",
+          "metric": 5.0,
+          "us_steel": null,
+          "crochet": false,
+          "knitting": true,
+          "hook": "H",
+          "name": "US 8  - 5.0 mm",
+          "pretty_metric": "5"
+        }
+      ],
+      "notes_html": "\n<p>Sizes: 3 (6, 12, 18, 24) mois <br />Yarn Needed: 2 (2, 3, 3, 4) balls <br />Also Needed: 1 bouton 14mm</p>\n",
+      "notes": "Sizes: 3 (6, 12, 18, 24) mois\r\nYarn Needed: 2 (2, 3, 3, 4) balls\r\nAlso Needed: 1 bouton 14mm",
+      "languages": [
+        {
+          "code": "fr",
+          "id": 2,
+          "name": "French",
+          "permalink": "fr",
+          "short_name": "French",
+          "universal": false
+        }
+      ],
+      "packs": [
+        {
+          "id": 17447053,
+          "primary_pack_id": null,
+          "project_id": null,
+          "skeins": null,
+          "stash_id": null,
+          "total_grams": null,
+          "total_meters": null,
+          "total_ounces": null,
+          "total_yards": null,
+          "yarn_id": 3508,
+          "yarn_name": "Phildar Rivage (50% viscose)",
+          "yarn_weight": {
+            "crochet_gauge": "",
+            "id": 1,
+            "knit_gauge": "18",
+            "max_gauge": null,
+            "min_gauge": null,
+            "name": "Aran",
+            "ply": "10",
+            "wpi": "8"
+          },
+          "colorway": null,
+          "shop_name": null,
+          "yarn": {
+            "permalink": "phildar-rivage-50-viscose",
+            "id": 3508,
+            "name": "Rivage (50% viscose)",
+            "yarn_company_name": "Phildar",
+            "yarn_company_id": 221
+          },
+          "quantity_description": null,
+          "personal_name": null,
+          "dye_lot": null,
+          "color_family_id": null,
+          "grams_per_skein": null,
+          "yards_per_skein": null,
+          "meters_per_skein": null,
+          "ounces_per_skein": null,
+          "prefer_metric_weight": true,
+          "prefer_metric_length": false,
+          "shop_id": null,
+          "thread_size": null,
+          "purchased_date": null
+        }
+      ],
+      "printings": [
+        {
+          "created_at": "2007/11/27 01:14:50 -0500",
+          "id": 3118,
+          "pattern_id": 601,
+          "pattern_not_available": false,
+          "primary_source": true,
+          "pattern_source": {
+            "amazon_rating": null,
+            "amazon_url": null,
+            "author": "",
+            "id": 231,
+            "list_price": null,
+            "name": "Phildar No. 426, Layette, Printemps-Été/Spring-Summer 2005",
+            "out_of_print": false,
+            "pattern_source_type_id": 5,
+            "patterns_count": 7,
+            "permalink": "phildar-no-426-layette-printemps-ete-spring-summer-2005",
+            "price": null,
+            "shelf_image_path": "http://images4.ravelry.com/uploads/MSCRoman/6338649/cover_shelved.jpg",
+            "url": "",
+            "pattern_source_type": {
+              "id": 5,
+              "name": "Pamphlet",
+              "requires_url": false,
+              "long_name": "Pamphlet or booklet",
+              "can_add_to_library": true
+            }
+          }
+        }
+      ],
+      "yarn_weight": {
+        "crochet_gauge": "",
+        "id": 1,
+        "knit_gauge": "18",
+        "max_gauge": null,
+        "min_gauge": null,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      },
+      "craft": { "id": 2, "name": "Knitting", "permalink": "knitting" },
+      "pattern_categories": [
+        {
+          "id": 308,
+          "name": "Sleeveless Top",
+          "permalink": "sleeveless-top",
+          "parent": {
+            "id": 912,
+            "name": "Tops",
+            "permalink": "tops",
+            "parent": {
+              "id": 302,
+              "name": "Clothing",
+              "permalink": "clothing",
+              "parent": {
+                "id": 301,
+                "name": "Categories",
+                "permalink": "categories"
+              }
+            }
+          }
+        }
+      ],
+      "pattern_attributes": [
+        { "id": 2, "permalink": "female" },
+        { "id": 4, "permalink": "baby" },
+        { "id": 7, "permalink": "toddler" },
+        { "id": 61, "permalink": "eyelets" },
+        { "id": 70, "permalink": "textured" },
+        { "id": 97, "permalink": "crew-neck" },
+        { "id": 121, "permalink": "sleeveless" },
+        { "id": 136, "permalink": "buttoned" },
+        { "id": 139, "permalink": "backfastening" },
+        { "id": 190, "permalink": "buttonholes" },
+        { "id": 62, "permalink": "lace" },
+        { "id": 86, "permalink": "seamed" },
+        { "id": 267, "permalink": "written-pattern" },
+        { "id": 285, "permalink": "worked-flat" }
+      ],
+      "pattern_author": {
+        "crochet_pattern_count": 259,
+        "favorites_count": 1519,
+        "id": 202,
+        "knitting_pattern_count": 3850,
+        "name": "Phildar Design Team",
+        "patterns_count": 4109,
+        "permalink": "phildar-design-team",
+        "notes": "",
+        "notes_html": null,
+        "users": []
+      },
+      "photos": [
+        {
+          "id": 24371,
+          "sort_order": 1,
+          "user_id": 52,
+          "x_offset": -36,
+          "y_offset": 6,
+          "square_url": "https://images4-h.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_square.jpg",
+          "medium_url": "https://images4-h.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_medium.jpg",
+          "thumbnail_url": "https://images4-g.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_thumbnail.jpg",
+          "small_url": "https://images4-g.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_small.jpg",
+          "flickr_url": "http://www.flickr.com/photos/48527722@N00/447701457",
+          "shelved_url": "https://images4-g.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_shelved.jpg",
+          "medium2_url": "https://images4-a.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_medium2.jpg",
+          "small2_url": "https://images4-h.ravelrycache.com/uploads/elinor/561363442/447701457_f2ed2ec151_z_small2.jpg",
+          "caption": null,
+          "caption_html": null,
+          "copyright_holder": null,
+          "aspect_ratio": 1.5037593984962405
+        },
+        {
+          "id": 8905958,
+          "sort_order": 2,
+          "user_id": 52,
+          "x_offset": 0,
+          "y_offset": 0,
+          "square_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008_s.jpg",
+          "medium_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008.jpg",
+          "thumbnail_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008_t.jpg",
+          "small_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008_m.jpg",
+          "flickr_url": "http://www.flickr.com/photos/48527722@N00/447697008",
+          "shelved_url": null,
+          "medium2_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008.jpg",
+          "small2_url": "https://images4-g.ravelrycache.com/flickr/4/4/7/447697008/447697008_n.jpg",
+          "caption": null,
+          "caption_html": null,
+          "copyright_holder": null,
+          "aspect_ratio": 1.5037593984962405
+        }
+      ],
+      "pattern_type": {
+        "clothing": true,
+        "id": 5,
+        "name": "Baby",
+        "permalink": "baby"
+      }
+    }
+  }
+}
