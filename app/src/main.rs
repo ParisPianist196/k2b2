@@ -1,6 +1,8 @@
 pub mod extract;
+use tokio;
 
-fn main() {
-    extract::fetch_patterns();
+#[tokio::main]
+async fn main() {
     println!("Hello, world!");
+    extract::fetch_patterns().await;
 }
