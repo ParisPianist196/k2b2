@@ -11,6 +11,9 @@ pub enum RavelryError {
 
     #[error("File error: {0}")]
     FileError(#[from] std::io::Error),
+
+    #[error("File error: {0}")]
+    JsonError(#[from] serde_json::Error),
 }
 
 #[derive(Debug, Error)]

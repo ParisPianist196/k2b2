@@ -1,4 +1,5 @@
 use crate::errors::RavelryError;
+use crate::helpers::attribute_helpers::AttributeWrapper;
 use crate::pattern::{PatternFullItem, PatternFullListItem, PatternList};
 use futures::{StreamExt, stream};
 use reqwest::Client;
@@ -13,6 +14,7 @@ pub struct RavelryClient {
     base_url: String,
     pattern_endpoint: String,
     full_pattern_endpoint: String,
+    attributes_endpoint: String,
 }
 
 impl RavelryClient {
@@ -27,6 +29,7 @@ impl RavelryClient {
             base_url: "https://api.ravelry.com".to_string(),
             pattern_endpoint: "/patterns/search.json".to_string(),
             full_pattern_endpoint: "/patterns".to_string(),
+            attributes_endpoint: "/pattern_attributes/groups.json".to_string(),
         })
     }
 
@@ -37,11 +40,8 @@ impl RavelryClient {
     pub async fn parse_pattern_items(
         &self,
         pattern_list: &String,
-    ) -> Result<Vec<PatternFullListItem>, String> {
-        let pattern_item_list: PatternList = match serde_json::from_str(&pattern_list) {
-            Ok(list) => list,
-            Err(e) => return Err("Couldn't get patterns 4: ".to_string() + &e.to_string()),
-        };
+    ) -> Result<Vec<PatternFullListItem>, RavelryError> {
+        let pattern_item_list: PatternList = serde_json::from_str(&pattern_list)?;
 
         let full_list = stream::iter(pattern_item_list.patterns)
             .map(|item| async move { self.get_pattern(item.id).await })
@@ -75,6 +75,17 @@ impl RavelryClient {
         Ok(self
             .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
             .await?)
+    }
+
+    pub async fn get_attributes(&self) -> Result<(), RavelryError> {
+        let wrapper: AttributeWrapper = self
+            .get_from_api(self.base_url.clone() + &self.attributes_endpoint, None)
+            .await?;
+        fs::write(
+            "./src/data/attributes.json",
+            serde_json::to_string(&wrapper).unwrap(),
+        )?;
+        Ok(())
     }
 
     async fn get_from_api<T>(

@@ -27,15 +27,22 @@ pub struct PatternFullListItem {
     pattern_attributes: Vec<Attribute>,
 }
 
-pub type PatternPoint = SimplePoint<3>;
+pub type PatternPoint = SimplePoint<336>;
 
 impl PatternFullListItem {
     pub fn to_point(&self) -> Result<PatternPoint, KNNError> {
-        Ok(SimplePoint([
-            NotNan::new(self.gauge).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
-            NotNan::new(self.row_gauge).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
-            NotNan::new(self.craft.id as f32).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
-        ]))
+        let mut data = [NotNan::new(0.0f32).map_err(|e| KNNError::NaNUnwrap(0, e))?; 336];
+        data[0] = NotNan::new(self.gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
+        data[1] = NotNan::new(self.row_gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
+        data[2] = NotNan::new(self.craft.id as f32)
+            .map_err(|e: nabo::FloatIsNan| KNNError::NaNUnwrap(0, e))?;
+
+        for atr in &self.pattern_attributes {
+            data[atr.id as usize] =
+                NotNan::new(1f32).map_err(|e| KNNError::NaNUnwrap(atr.id, e))?;
+        }
+
+        Ok(SimplePoint(data))
     }
 }
 

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "name": "male"
+  },
+  {
+    "id": 2,
+    "name": "female"
+  },
+  {
+    "id": 3,
+    "name": "unisex"
+  },
+  {
+    "id": 4,
+    "name": "baby"
+  },
+  {
+    "id": 5,
+    "name": "newborn"
+  },
+  {
+    "id": 6,
+    "name": "preemie"
+  },
+  {
+    "id": 7,
+    "name": "toddler (1-3)"
+  },
+  {
+    "id": 8,
+    "name": "child (4-12)"
+  },
+  {
+    "id": 9,
+    "name": "teen (13-17)"
+  },
+  {
+    "id": 10,
+    "name": "adult"
+  },
+  {
+    "id": 11,
+    "name": "oversized fit"
+  },
+  {
+    "id": 12,
+    "name": "negative ease"
+  },
+  {
+    "id": 13,
+    "name": "petite fit"
+  },
+  {
+    "id": 14,
+    "name": "plus fit"
+  },
+  {
+    "id": 16,
+    "name": "maternity fit"
+  },
+  {
+    "id": 17,
+    "name": "no ease"
+  },
+  {
+    "id": 18,
+    "name": "fitted"
+  },
+  {
+    "id": 19,
+    "name": "miniature"
+  },
+  {
+    "id": 20,
+    "name": "doll"
+  },
+  {
+    "id": 21,
+    "name": "tall fit"
+  },
+  {
+    "id": 22,
+    "name": "toe up "
+  },
+  {
+    "id": 23,
+    "name": "top/cuff down "
+  },
+  {
+    "id": 24,
+    "name": "starting in middle  "
+  },
+  {
+    "id": 25,
+    "name": "other heel"
+  },
+  {
+    "id": 26,
+    "name": "heel flap"
+  },
+  {
+    "id": 29,
+    "name": "no shaping"
+  },
+  {
+    "id": 30,
+    "name": "seamed sock"
+  },
+  {
+    "id": 53,
+    "name": "bobble / popcorn / nupp"
+  },
+  {
+    "id": 55,
+    "name": "beads / pailettes"
+  },
+  {
+    "id": 56,
+    "name": "cables"
+  },
+  {
+    "id": 57,
+    "name": "chevron / flame stitch "
+  },
+  {
+    "id": 60,
+    "name": "fringe"
+  },
+  {
+    "id": 61,
+    "name": "eyelets"
+  },
+  {
+    "id": 62,
+    "name": "lace"
+  },
+  {
+    "id": 63,
+    "name": "reversible"
+  },
+  {
+    "id": 64,
+    "name": "ribbed / ribbing"
+  },
+  {
+    "id": 66,
+    "name": "stripes"
+  },
+  {
+    "id": 67,
+    "name": "elastic"
+  },
+  {
+    "id": 68,
+    "name": "picots"
+  },
+  {
+    "id": 69,
+    "name": "ripple"
+  },
+  {
+    "id": 70,
+    "name": "textured"
+  },
+  {
+    "id": 73,
+    "name": "tassel / pompom"
+  },
+  {
+    "id": 75,
+    "name": "mesh"
+  },
+  {
+    "id": 78,
+    "name": "any pockets"
+  },
+  {
+    "id": 79,
+    "name": "patch"
+  },
+  {
+    "id": 82,
+    "name": "tubular"
+  },
+  {
+    "id": 83,
+    "name": "afterthought pocket"
+  },
+  {
+    "id": 85,
+    "name": "hood"
+  },
+  {
+    "id": 86,
+    "name": "seamed"
+  },
+  {
+    "id": 88,
+    "name": "circular yoke"
+  },
+  {
+    "id": 89,
+    "name": "convertible"
+  },
+  {
+    "id": 91,
+    "name": "boat neck"
+  },
+  {
+    "id": 92,
+    "name": "ballet neck"
+  },
+  {
+    "id": 93,
+    "name": "collared"
+  },
+  {
+    "id": 94,
+    "name": "peter pan"
+  },
+  {
+    "id": 95,
+    "name": "notched"
+  },
+  {
+    "id": 96,
+    "name": "shawl collar"
+  },
+  {
+    "id": 97,
+    "name": "crew neck"
+  },
+  {
+    "id": 98,
+    "name": "cowl neck"
+  },
+  {
+    "id": 99,
+    "name": "shirt"
+  },
+  {
+    "id": 100,
+    "name": "henley"
+  },
+  {
+    "id": 102,
+    "name": "keyhole neck"
+  },
+  {
+    "id": 103,
+    "name": "scoop neck"
+  },
+  {
+    "id": 104,
+    "name": "square neck"
+  },
+  {
+    "id": 105,
+    "name": "sweetheart neck"
+  },
+  {
+    "id": 106,
+    "name": "turtle neck"
+  },
+  {
+    "id": 107,
+    "name": "v neck"
+  },
+  {
+    "id": 108,
+    "name": "surplice"
+  },
+  {
+    "id": 109,
+    "name": "darts"
+  },
+  {
+    "id": 111,
+    "name": "waist shaping"
+  },
+  {
+    "id": 113,
+    "name": "zipper"
+  },
+  {
+    "id": 114,
+    "name": "any sleeves"
+  },
+  {
+    "id": 116,
+    "name": "3/4 length"
+  },
+  {
+    "id": 117,
+    "name": "long"
+  },
+  {
+    "id": 118,
+    "name": "elbow"
+  },
+  {
+    "id": 119,
+    "name": "short"
+  },
+  {
+    "id": 120,
+    "name": "cap"
+  },
+  {
+    "id": 121,
+    "name": "sleeveless"
+  },
+  {
+    "id": 123,
+    "name": "set-in"
+  },
+  {
+    "id": 124,
+    "name": "flutter"
+  },
+  {
+    "id": 125,
+    "name": "dolman"
+  },
+  {
+    "id": 127,
+    "name": "raglan"
+  },
+  {
+    "id": 128,
+    "name": "Nalgar (EZ notation)"
+  },
+  {
+    "id": 129,
+    "name": "set in"
+  },
+  {
+    "id": 130,
+    "name": "saddle shoulder"
+  },
+  {
+    "id": 131,
+    "name": "gathers"
+  },
+  {
+    "id": 132,
+    "name": "hems"
+  },
+  {
+    "id": 133,
+    "name": "ruffles"
+  },
+  {
+    "id": 134,
+    "name": "tied"
+  },
+  {
+    "id": 136,
+    "name": "buttoned"
+  },
+  {
+    "id": 137,
+    "name": "front fastening"
+  },
+  {
+    "id": 138,
+    "name": "shoulder fastening"
+  },
+  {
+    "id": 139,
+    "name": "back fastening"
+  },
+  {
+    "id": 140,
+    "name": "snaps"
+  },
+  {
+    "id": 141,
+    "name": "asymmetric"
+  },
+  {
+    "id": 142,
+    "name": "double breasted"
+  },
+  {
+    "id": 143,
+    "name": "single breasted"
+  },
+  {
+    "id": 144,
+    "name": "lined"
+  },
+  {
+    "id": 145,
+    "name": "pleated"
+  },
+  {
+    "id": 146,
+    "name": "wrap"
+  },
+  {
+    "id": 148,
+    "name": "swing"
+  },
+  {
+    "id": 150,
+    "name": "straight"
+  },
+  {
+    "id": 152,
+    "name": "A line"
+  },
+  {
+    "id": 153,
+    "name": "empire waist"
+  },
+  {
+    "id": 154,
+    "name": "box pleats"
+  },
+  {
+    "id": 156,
+    "name": "peplum"
+  },
+  {
+    "id": 157,
+    "name": "facings"
+  },
+  {
+    "id": 158,
+    "name": "broomstick crochet"
+  },
+  {
+    "id": 159,
+    "name": "bruges crochet"
+  },
+  {
+    "id": 160,
+    "name": "bullion / roll stitch"
+  },
+  {
+    "id": 161,
+    "name": "clones knot"
+  },
+  {
+    "id": 162,
+    "name": "cro-tatting / crochet"
+  },
+  {
+    "id": 163,
+    "name": "cro-hook / croknit"
+  },
+  {
+    "id": 164,
+    "name": "double knitting"
+  },
+  {
+    "id": 165,
+    "name": "dropped stitches"
+  },
+  {
+    "id": 166,
+    "name": "entrelac"
+  },
+  {
+    "id": 167,
+    "name": "filet crochet"
+  },
+  {
+    "id": 168,
+    "name": "front/back post stitch"
+  },
+  {
+    "id": 169,
+    "name": "hairpin crochet"
+  },
+  {
+    "id": 170,
+    "name": "Irish crochet"
+  },
+  {
+    "id": 171,
+    "name": "lover's knot/Solomon's knot/knot stitch"
+  },
+  {
+    "id": 173,
+    "name": "modular / join as you go"
+  },
+  {
+    "id": 174,
+    "name": "moebius"
+  },
+  {
+    "id": 178,
+    "name": "Tunisian / afghan crochet"
+  },
+  {
+    "id": 181,
+    "name": "stranded"
+  },
+  {
+    "id": 183,
+    "name": "illusion/shadow"
+  },
+  {
+    "id": 184,
+    "name": "Intarsia"
+  },
+  {
+    "id": 186,
+    "name": "mosaic"
+  },
+  {
+    "id": 189,
+    "name": "bias"
+  },
+  {
+    "id": 190,
+    "name": "buttonholes"
+  },
+  {
+    "id": 193,
+    "name": "icord"
+  },
+  {
+    "id": 196,
+    "name": "felted/fulled"
+  },
+  {
+    "id": 197,
+    "name": "freeform"
+  },
+  {
+    "id": 200,
+    "name": "kitchener/grafting"
+  },
+  {
+    "id": 201,
+    "name": "selvedge"
+  },
+  {
+    "id": 204,
+    "name": "one-piece "
+  },
+  {
+    "id": 205,
+    "name": "seamless"
+  },
+  {
+    "id": 206,
+    "name": "short rows"
+  },
+  {
+    "id": 207,
+    "name": "sideways"
+  },
+  {
+    "id": 210,
+    "name": "steeks"
+  },
+  {
+    "id": 211,
+    "name": "top down"
+  },
+  {
+    "id": 212,
+    "name": "bottom up"
+  },
+  {
+    "id": 213,
+    "name": "thrums"
+  },
+  {
+    "id": 216,
+    "name": "Andean / Peruvian"
+  },
+  {
+    "id": 217,
+    "name": "amigurumi"
+  },
+  {
+    "id": 218,
+    "name": "Aran"
+  },
+  {
+    "id": 219,
+    "name": "Bavarian"
+  },
+  {
+    "id": 221,
+    "name": "Cowichan (Salish)"
+  },
+  {
+    "id": 222,
+    "name": "Danish"
+  },
+  {
+    "id": 223,
+    "name": "Estonian"
+  },
+  {
+    "id": 224,
+    "name": "Faroese"
+  },
+  {
+    "id": 225,
+    "name": "Finnish / Suomi "
+  },
+  {
+    "id": 226,
+    "name": "Guernsey / Gansey"
+  },
+  {
+    "id": 227,
+    "name": "Icelandic"
+  },
+  {
+    "id": 228,
+    "name": "Irish"
+  },
+  {
+    "id": 229,
+    "name": "Latvian"
+  },
+  {
+    "id": 230,
+    "name": "Norwegian"
+  },
+  {
+    "id": 231,
+    "name": "Orenburg"
+  },
+  {
+    "id": 232,
+    "name": "Sami"
+  },
+  {
+    "id": 233,
+    "name": "Shetland"
+  },
+  {
+    "id": 234,
+    "name": "Swedish"
+  },
+  {
+    "id": 235,
+    "name": "Turkish"
+  },
+  {
+    "id": 238,
+    "name": "circle"
+  },
+  {
+    "id": 239,
+    "name": "hexagon"
+  },
+  {
+    "id": 240,
+    "name": "octagon"
+  },
+  {
+    "id": 241,
+    "name": "oval"
+  },
+  {
+    "id": 242,
+    "name": "rectangle"
+  },
+  {
+    "id": 243,
+    "name": "square"
+  },
+  {
+    "id": 244,
+    "name": "triangle"
+  },
+  {
+    "id": 245,
+    "name": "pentagon"
+  },
+  {
+    "id": 247,
+    "name": "3 dimensional"
+  },
+  {
+    "id": 248,
+    "name": "sphere"
+  },
+  {
+    "id": 249,
+    "name": "cube"
+  },
+  {
+    "id": 250,
+    "name": "pyramid"
+  },
+  {
+    "id": 251,
+    "name": "star"
+  },
+  {
+    "id": 252,
+    "name": "halter"
+  },
+  {
+    "id": 253,
+    "name": "mock turtle"
+  },
+  {
+    "id": 254,
+    "name": "hidden / inseam"
+  },
+  {
+    "id": 255,
+    "name": "rolled"
+  },
+  {
+    "id": 256,
+    "name": "mandarin"
+  },
+  {
+    "id": 257,
+    "name": "positive ease"
+  },
+  {
+    "id": 258,
+    "name": "two at a time"
+  },
+  {
+    "id": 259,
+    "name": "short row heel"
+  },
+  {
+    "id": 260,
+    "name": "Dutch heel"
+  },
+  {
+    "id": 261,
+    "name": "afterthought heel"
+  },
+  {
+    "id": 262,
+    "name": "wide"
+  },
+  {
+    "id": 263,
+    "name": "star"
+  },
+  {
+    "id": 264,
+    "name": "short row toe"
+  },
+  {
+    "id": 265,
+    "name": "chart"
+  },
+  {
+    "id": 266,
+    "name": "photo tutorial"
+  },
+  {
+    "id": 267,
+    "name": "written pattern"
+  },
+  {
+    "id": 268,
+    "name": "video tutorial"
+  },
+  {
+    "id": 269,
+    "name": "Fair Isle"
+  },
+  {
+    "id": 271,
+    "name": "drop"
+  },
+  {
+    "id": 272,
+    "name": "Mature Content"
+  },
+  {
+    "id": 273,
+    "name": "granny square"
+  },
+  {
+    "id": 274,
+    "name": "tapestry crochet"
+  },
+  {
+    "id": 275,
+    "name": "modified drop"
+  },
+  {
+    "id": 277,
+    "name": "tulip"
+  },
+  {
+    "id": 278,
+    "name": "puffed"
+  },
+  {
+    "id": 279,
+    "name": "bracelet length"
+  },
+  {
+    "id": 280,
+    "name": "cuffed"
+  },
+  {
+    "id": 281,
+    "name": "funnel neck"
+  },
+  {
+    "id": 283,
+    "name": "cropped"
+  },
+  {
+    "id": 284,
+    "name": "smocked"
+  },
+  {
+    "id": 285,
+    "name": "worked flat"
+  },
+  {
+    "id": 286,
+    "name": "worked in the round"
+  },
+  {
+    "id": 287,
+    "name": "twined knitting"
+  },
+  {
+    "id": 289,
+    "name": "racer back"
+  },
+  {
+    "id": 290,
+    "name": "duplicate stitch"
+  },
+  {
+    "id": 291,
+    "name": "embroidery"
+  },
+  {
+    "id": 292,
+    "name": "crocheted edging"
+  },
+  {
+    "id": 293,
+    "name": "icord edging"
+  },
+  {
+    "id": 294,
+    "name": "lace edging"
+  },
+  {
+    "id": 295,
+    "name": "other edging"
+  },
+  {
+    "id": 296,
+    "name": "surface crochet"
+  },
+  {
+    "id": 297,
+    "name": "twisted stitches"
+  },
+  {
+    "id": 298,
+    "name": "slipped stitches"
+  },
+  {
+    "id": 299,
+    "name": "three needle bind off"
+  },
+  {
+    "id": 300,
+    "name": "gusset"
+  },
+  {
+    "id": 301,
+    "name": "provisional cast-on"
+  },
+  {
+    "id": 302,
+    "name": "other"
+  },
+  {
+    "id": 303,
+    "name": "shaped arches"
+  },
+  {
+    "id": 304,
+    "name": "half-circle"
+  },
+  {
+    "id": 306,
+    "name": "other"
+  },
+  {
+    "id": 307,
+    "name": "placeholder"
+  },
+  {
+    "id": 308,
+    "name": "braids / plaiting"
+  },
+  {
+    "id": 309,
+    "name": "corrugated ribbing"
+  },
+  {
+    "id": 310,
+    "name": "recipe - percentage / calculated"
+  },
+  {
+    "id": 311,
+    "name": "stripes / colorwork"
+  },
+  {
+    "id": 312,
+    "name": "appliqued / embellished"
+  },
+  {
+    "id": 313,
+    "name": "pineapple crochet"
+  },
+  {
+    "id": 314,
+    "name": "motifs"
+  },
+  {
+    "id": 315,
+    "name": "slip stitch crochet"
+  },
+  {
+    "id": 316,
+    "name": "machine instructions"
+  },
+  {
+    "id": 317,
+    "name": "crescent"
+  },
+  {
+    "id": 318,
+    "name": "has schematic"
+  },
+  {
+    "id": 319,
+    "name": "contiguous"
+  },
+  {
+    "id": 320,
+    "name": "brioche / tuck stitch"
+  },
+  {
+    "id": 321,
+    "name": "low vision"
+  },
+  {
+    "id": 322,
+    "name": "adaptive design"
+  },
+  {
+    "id": 323,
+    "name": "medical device access"
+  },
+  {
+    "id": 324,
+    "name": "medical device support"
+  },
+  {
+    "id": 325,
+    "name": "mobility aid support"
+  },
+  {
+    "id": 326,
+    "name": "therapy aid/toy"
+  },
+  {
+    "id": 327,
+    "name": "other"
+  },
+  {
+    "id": 328,
+    "name": "screen reader access"
+  },
+  {
+    "id": 329,
+    "name": "digital audio"
+  },
+  {
+    "id": 330,
+    "name": "digital braille"
+  },
+  {
+    "id": 331,
+    "name": "press braille"
+  },
+  {
+    "id": 332,
+    "name": "captioned video"
+  },
+  {
+    "id": 333,
+    "name": "color blind accessible"
+  }
+]
