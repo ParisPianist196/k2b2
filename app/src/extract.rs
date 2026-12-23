@@ -1,6 +1,8 @@
+use crate::errors::RavelryError;
 use crate::pattern::{PatternFullItem, PatternFullListItem, PatternList};
 use futures::{StreamExt, stream};
 use reqwest::Client;
+use serde::de::DeserializeOwned;
 use std::env;
 use std::fs;
 
@@ -14,7 +16,7 @@ pub struct RavelryClient {
 }
 
 impl RavelryClient {
-    async fn build() -> Result<RavelryClient, std::env::VarError> {
+    pub async fn build() -> Result<RavelryClient, std::env::VarError> {
         let username = env::var("APP_USERNAME")?;
         let password = env::var("APP_PASSWORD")?;
         let client = Client::new();
@@ -28,29 +30,14 @@ impl RavelryClient {
         })
     }
 
-    async fn get_patterns(&self) -> Result<(), String> {
-        // let params = [("page_size", "10")];
-        // let res = self
-        //     .client
-        //     .get(self.base_url + &self.pattern_endpoint)
-        //     .basic_auth(self.username, Some(self.password))
-        //     .query(&params)
-        //     .send()
-        //     .await;
-        // let patterns = match res {
-        //     Ok(r) => r.text().await,
-        //     Err(e) => return Err("Couldn't get patterns 1".to_string()),
-        // };
-        // let pattern_list: String = match patterns {
-        //     Ok(p) => p,
-        //     Err(e) => return Err("Couldn't get patterns 2".to_string()),
-        // };
+    pub fn read_pattern_list_from_file() -> Result<String, RavelryError> {
+        Ok(fs::read_to_string("./src/patterns.json").map_err(|e| RavelryError::FileError(e))?)
+    }
 
-        let pattern_list: String = match fs::read_to_string("./src/patterns.json") {
-            Ok(s) => s,
-            Err(e) => return Err("Couldn't get patterns 3: ".to_string() + &e.to_string()),
-        };
-
+    pub async fn parse_pattern_items(
+        &self,
+        pattern_list: &String,
+    ) -> Result<Vec<PatternFullListItem>, String> {
         let pattern_item_list: PatternList = match serde_json::from_str(&pattern_list) {
             Ok(list) => list,
             Err(e) => return Err("Couldn't get patterns 4: ".to_string() + &e.to_string()),
@@ -61,64 +48,62 @@ impl RavelryClient {
             .buffer_unordered(10)
             .collect::<Vec<_>>()
             .await;
-        println!("{:?}", full_list);
+
         let final_list: Vec<PatternFullListItem> = full_list
             .iter()
             .map(|res| res.as_ref().unwrap())
             .map(|item| item.pattern.clone())
             .collect();
-        let json = serde_json::to_string_pretty(&final_list).unwrap();
-        match fs::write("final.json", json) {
-            Ok(_) => (),
-            Err(e) => return Err("Couldn't get patterns 8: ".to_string() + &e.to_string()),
-        };
 
-        Ok(())
+        Ok(final_list)
     }
 
-    async fn get_pattern(&self, id: u32) -> Result<PatternFullItem, String> {
-        let res = self
+    async fn get_pattern(&self, id: u32) -> Result<PatternFullItem, RavelryError> {
+        Ok(self
+            .get_from_api(
+                format!(
+                    "{}{}/{}.json",
+                    self.base_url, self.full_pattern_endpoint, id
+                ),
+                None,
+            )
+            .await?)
+    }
+
+    async fn get_patterns(&self) -> Result<String, RavelryError> {
+        let params = Some(vec![("page_size", "10")]);
+        Ok(self
+            .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
+            .await?)
+    }
+
+    async fn get_from_api<T>(
+        &self,
+        url: String,
+        params: Option<Vec<(&str, &str)>>,
+    ) -> Result<T, RavelryError>
+    where
+        T: DeserializeOwned,
+    {
+        let response = self
             .client
-            .get(format!(
-                "{}{}/{}.json",
-                self.base_url, &self.full_pattern_endpoint, id,
-            ))
+            .get(&url)
             .basic_auth(&self.username, Some(&self.password))
+            .query(&params)
             .send()
-            .await;
-        let unwrapped_res = match res {
-            Ok(r) => r.text().await,
-            Err(e) => return Err("Couldn't get patterns 5: ".to_string() + &e.to_string()),
-        };
-        let pattern: String = match unwrapped_res {
-            Ok(p) => p,
-            Err(e) => return Err("Couldn't get patterns 6: ".to_string() + &e.to_string()),
-        };
-        let pattern_item: PatternFullItem = match serde_json::from_str(&pattern) {
-            Ok(list) => list,
-            Err(e) => return Err("Couldn't get patterns 7: ".to_string() + &e.to_string()),
-        };
-        Ok(pattern_item)
-    }
-}
+            .await?;
 
-pub async fn fetch_patterns() -> Result<(), String> {
-    let r_client = match RavelryClient::build().await {
-        Ok(v) => v,
-        Err(error) => {
-            eprintln!("Failed to read file: {}", error);
-            return Err("oops".to_string());
+        if response.status() == reqwest::StatusCode::NOT_FOUND {
+            return Err(RavelryError::NotFound(url));
         }
-    };
-    // r_client.get_patterns().await?;
-    // let res = r_client.get_pattern(601).await?;
-    Ok(())
-}
 
-#[cfg(test)]
-mod tests {
-    use super::*;
+        let pattern = response.error_for_status()?.json::<T>().await?;
 
-    #[test]
-    fn case_sensitive() {}
+        Ok(pattern)
+    }
+
+    pub fn save_list_to_file(final_list: &Vec<PatternFullListItem>) -> Result<(), RavelryError> {
+        let json = serde_json::to_string_pretty(final_list).unwrap();
+        Ok(fs::write("final.json", json).map_err(|e| RavelryError::FileError(e))?)
+    }
 }

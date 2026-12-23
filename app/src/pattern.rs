@@ -1,5 +1,4 @@
 use serde::{Deserialize, Serialize};
-use std::fmt::Display;
 
 #[derive(Debug, Deserialize)]
 pub struct PatternList {
@@ -9,7 +8,6 @@ pub struct PatternList {
 #[derive(Debug, Deserialize)]
 pub struct PatternListItem {
     pub id: u32,
-    free: bool,
 }
 
 #[derive(Debug, Deserialize)]
