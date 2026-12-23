@@ -31,7 +31,7 @@ impl RavelryClient {
     }
 
     pub fn read_pattern_list_from_file() -> Result<String, RavelryError> {
-        Ok(fs::read_to_string("./src/patterns.json").map_err(|e| RavelryError::FileError(e))?)
+        Ok(fs::read_to_string("./src/data/patterns.json")?)
     }
 
     pub async fn parse_pattern_items(
@@ -104,6 +104,6 @@ impl RavelryClient {
 
     pub fn save_list_to_file(final_list: &Vec<PatternFullListItem>) -> Result<(), RavelryError> {
         let json = serde_json::to_string_pretty(final_list).unwrap();
-        Ok(fs::write("final.json", json).map_err(|e| RavelryError::FileError(e))?)
+        Ok(fs::write("final.json", json)?)
     }
 }

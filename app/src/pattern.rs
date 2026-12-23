@@ -1,4 +1,7 @@
+use nabo::{NotNan, simple_point::SimplePoint};
 use serde::{Deserialize, Serialize};
+
+use crate::errors::{KNNError, RavelryError};
 
 #[derive(Debug, Deserialize)]
 pub struct PatternList {
@@ -22,6 +25,18 @@ pub struct PatternFullListItem {
     row_gauge: f32,
     craft: Craft,
     pattern_attributes: Vec<Attribute>,
+}
+
+pub type PatternPoint = SimplePoint<3>;
+
+impl PatternFullListItem {
+    pub fn to_point(&self) -> Result<PatternPoint, KNNError> {
+        Ok(SimplePoint([
+            NotNan::new(self.gauge).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
+            NotNan::new(self.row_gauge).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
+            NotNan::new(self.craft.id as f32).map_err(|e| KNNError::NaNUnwrap(self.id, e))?,
+        ]))
+    }
 }
 
 #[derive(Debug, Deserialize, Serialize, Clone)]

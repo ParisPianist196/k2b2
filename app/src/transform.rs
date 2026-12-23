@@ -1,11 +1,14 @@
 use std::fs;
 
+use crate::errors::KNNError;
 use crate::errors::RavelryError;
+use crate::pattern::PatternFullListItem;
+use crate::pattern::PatternPoint;
 use nabo::KDTree;
 use nabo::simple_point::*;
 
 pub fn get_pattern_full_list_from_file() -> Result<String, RavelryError> {
-    Ok(fs::read_to_string("./src/final.json").map_err(|e| RavelryError::FileError(e))?)
+    Ok(fs::read_to_string("./src/data/final.json")?)
 }
 
 pub fn test_stuff() -> () {
@@ -15,4 +18,8 @@ pub fn test_stuff() -> () {
     let neighbour = tree.knn(3, &query);
 
     println!("{:?}", neighbour);
+}
+
+pub fn items_to_cloud(items: &Vec<PatternFullListItem>) -> Result<Vec<PatternPoint>, KNNError> {
+    items.iter().map(|i| Ok(i.to_point()?)).collect()
 }
