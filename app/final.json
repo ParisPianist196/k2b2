@@ -1,0 +1,584 @@
+[
+  {
+    "id": 7456070,
+    "gauge": 16.0,
+    "row_gauge": 22.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 9,
+        "permalink": "teen"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 96,
+        "permalink": "shawl"
+      },
+      {
+        "id": 204,
+        "permalink": "one-piece"
+      },
+      {
+        "id": 205,
+        "permalink": "seamless"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 318,
+        "permalink": "schematic"
+      },
+      {
+        "id": 319,
+        "permalink": "contiguous"
+      }
+    ]
+  },
+  {
+    "id": 1255578,
+    "gauge": 16.0,
+    "row_gauge": 20.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 2,
+        "permalink": "female"
+      },
+      {
+        "id": 205,
+        "permalink": "seamless"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 311,
+        "permalink": "stripes-colorwork"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 14,
+        "permalink": "plus"
+      },
+      {
+        "id": 117,
+        "permalink": "long-sleeve"
+      },
+      {
+        "id": 127,
+        "permalink": "raglan-sleeve"
+      },
+      {
+        "id": 253,
+        "permalink": "mock-turtleneck"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      }
+    ]
+  },
+  {
+    "id": 7586425,
+    "gauge": 22.0,
+    "row_gauge": 30.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 3,
+        "permalink": "unisex"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 12,
+        "permalink": "negative-ease"
+      },
+      {
+        "id": 212,
+        "permalink": "bottom-up"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 300,
+        "permalink": "gusset"
+      },
+      {
+        "id": 311,
+        "permalink": "stripes-colorwork"
+      }
+    ]
+  },
+  {
+    "id": 7585554,
+    "gauge": 25.0,
+    "row_gauge": 35.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 3,
+        "permalink": "unisex"
+      },
+      {
+        "id": 8,
+        "permalink": "child"
+      },
+      {
+        "id": 9,
+        "permalink": "teen"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 193,
+        "permalink": "icord"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 1,
+        "permalink": "male"
+      },
+      {
+        "id": 2,
+        "permalink": "female"
+      }
+    ]
+  },
+  {
+    "id": 7586206,
+    "gauge": 18.0,
+    "row_gauge": 24.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 7,
+        "permalink": "toddler"
+      },
+      {
+        "id": 8,
+        "permalink": "child"
+      },
+      {
+        "id": 9,
+        "permalink": "teen"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 56,
+        "permalink": "cables"
+      },
+      {
+        "id": 70,
+        "permalink": "textured"
+      },
+      {
+        "id": 206,
+        "permalink": "short-rows"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 285,
+        "permalink": "worked-flat"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 297,
+        "permalink": "twisted-stitches"
+      },
+      {
+        "id": 298,
+        "permalink": "slipped-stitches"
+      }
+    ]
+  },
+  {
+    "id": 7521545,
+    "gauge": 13.0,
+    "row_gauge": 15.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 11,
+        "permalink": "oversized"
+      },
+      {
+        "id": 56,
+        "permalink": "cables"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 257,
+        "permalink": "positive-ease"
+      },
+      {
+        "id": 265,
+        "permalink": "chart"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 2,
+        "permalink": "female"
+      },
+      {
+        "id": 14,
+        "permalink": "plus"
+      }
+    ]
+  },
+  {
+    "id": 7392714,
+    "gauge": 17.0,
+    "row_gauge": 30.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 3,
+        "permalink": "unisex"
+      },
+      {
+        "id": 9,
+        "permalink": "teen"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 285,
+        "permalink": "worked-flat"
+      },
+      {
+        "id": 85,
+        "permalink": "hood"
+      }
+    ]
+  },
+  {
+    "id": 1189402,
+    "gauge": 21.0,
+    "row_gauge": 32.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 64,
+        "permalink": "ribbed"
+      },
+      {
+        "id": 88,
+        "permalink": "circular-yoke"
+      },
+      {
+        "id": 97,
+        "permalink": "crew-neck"
+      },
+      {
+        "id": 117,
+        "permalink": "long-sleeve"
+      },
+      {
+        "id": 200,
+        "permalink": "kitchener"
+      },
+      {
+        "id": 204,
+        "permalink": "one-piece"
+      },
+      {
+        "id": 205,
+        "permalink": "seamless"
+      },
+      {
+        "id": 206,
+        "permalink": "short-rows"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 279,
+        "permalink": "bracelet-sleeve"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 318,
+        "permalink": "schematic"
+      }
+    ]
+  },
+  {
+    "id": 1341627,
+    "gauge": 20.0,
+    "row_gauge": 28.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 3,
+        "permalink": "unisex"
+      },
+      {
+        "id": 9,
+        "permalink": "teen"
+      },
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 13,
+        "permalink": "petite"
+      },
+      {
+        "id": 14,
+        "permalink": "plus"
+      },
+      {
+        "id": 17,
+        "permalink": "no-ease"
+      },
+      {
+        "id": 18,
+        "permalink": "fitted"
+      },
+      {
+        "id": 53,
+        "permalink": "bobble-or-popcorn"
+      },
+      {
+        "id": 56,
+        "permalink": "cables"
+      },
+      {
+        "id": 64,
+        "permalink": "ribbed"
+      },
+      {
+        "id": 70,
+        "permalink": "textured"
+      },
+      {
+        "id": 88,
+        "permalink": "circular-yoke"
+      },
+      {
+        "id": 97,
+        "permalink": "crew-neck"
+      },
+      {
+        "id": 204,
+        "permalink": "one-piece"
+      },
+      {
+        "id": 205,
+        "permalink": "seamless"
+      },
+      {
+        "id": 206,
+        "permalink": "short-rows"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 257,
+        "permalink": "positive-ease"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 295,
+        "permalink": "other-edging"
+      },
+      {
+        "id": 297,
+        "permalink": "twisted-stitches"
+      },
+      {
+        "id": 1,
+        "permalink": "male"
+      },
+      {
+        "id": 2,
+        "permalink": "female"
+      }
+    ]
+  },
+  {
+    "id": 7563979,
+    "gauge": 17.75,
+    "row_gauge": 27.0,
+    "craft": {
+      "id": 2,
+      "name": "Knitting"
+    },
+    "pattern_attributes": [
+      {
+        "id": 10,
+        "permalink": "adult"
+      },
+      {
+        "id": 97,
+        "permalink": "crew-neck"
+      },
+      {
+        "id": 117,
+        "permalink": "long-sleeve"
+      },
+      {
+        "id": 150,
+        "permalink": "straight"
+      },
+      {
+        "id": 200,
+        "permalink": "kitchener"
+      },
+      {
+        "id": 204,
+        "permalink": "one-piece"
+      },
+      {
+        "id": 205,
+        "permalink": "seamless"
+      },
+      {
+        "id": 206,
+        "permalink": "short-rows"
+      },
+      {
+        "id": 207,
+        "permalink": "sideways"
+      },
+      {
+        "id": 211,
+        "permalink": "top-down"
+      },
+      {
+        "id": 267,
+        "permalink": "written-pattern"
+      },
+      {
+        "id": 271,
+        "permalink": "drop-sleeve"
+      },
+      {
+        "id": 283,
+        "permalink": "cropped"
+      },
+      {
+        "id": 285,
+        "permalink": "worked-flat"
+      },
+      {
+        "id": 286,
+        "permalink": "in-the-round"
+      },
+      {
+        "id": 318,
+        "permalink": "schematic"
+      }
+    ]
+  }
+]
