@@ -1,7 +1,7 @@
 use nabo::{NotNan, simple_point::SimplePoint};
 use serde::{Deserialize, Serialize};
 
-use crate::errors::{KNNError, RavelryError};
+use crate::errors::KNNError;
 
 #[derive(Debug, Deserialize)]
 pub struct PatternList {
@@ -21,10 +21,21 @@ pub struct PatternFullItem {
 #[derive(Debug, Deserialize, Serialize, Clone)]
 pub struct PatternFullListItem {
     id: u32,
+    name: String,
+    url: String,
     gauge: f32,
     row_gauge: f32,
     craft: Craft,
     pattern_attributes: Vec<Attribute>,
+    pattern_sources: Option<PatternSources>,
+}
+
+#[derive(Debug, Deserialize, Serialize, Clone)]
+pub struct PatternSources {
+    popularity: f32,
+    price: f32,
+    publication_date: String,
+    author: String,
 }
 
 pub type PatternPoint = SimplePoint<336>;
@@ -56,4 +67,10 @@ pub struct Craft {
 pub struct Attribute {
     id: u32,
     permalink: String,
+}
+
+#[derive(Debug, Deserialize, Serialize, Clone)]
+pub struct Designer {
+    id: u32,
+    name: String,
 }

@@ -39,11 +39,9 @@ impl RavelryClient {
 
     pub async fn parse_pattern_items(
         &self,
-        pattern_list: &String,
+        pattern_list: PatternList,
     ) -> Result<Vec<PatternFullListItem>, RavelryError> {
-        let pattern_item_list: PatternList = serde_json::from_str(&pattern_list)?;
-
-        let full_list = stream::iter(pattern_item_list.patterns)
+        let full_list = stream::iter(pattern_list.patterns)
             .map(|item| async move { self.get_pattern(item.id).await })
             .buffer_unordered(10)
             .collect::<Vec<_>>()
@@ -58,7 +56,7 @@ impl RavelryClient {
         Ok(final_list)
     }
 
-    async fn get_pattern(&self, id: u32) -> Result<PatternFullItem, RavelryError> {
+    pub async fn get_pattern(&self, id: u32) -> Result<PatternFullItem, RavelryError> {
         Ok(self
             .get_from_api(
                 format!(
@@ -70,7 +68,7 @@ impl RavelryClient {
             .await?)
     }
 
-    async fn get_patterns(&self) -> Result<String, RavelryError> {
+    pub async fn get_patterns(&self) -> Result<PatternList, RavelryError> {
         let params = Some(vec![("page_size", "10")]);
         Ok(self
             .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
