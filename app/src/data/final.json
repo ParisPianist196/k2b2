@@ -3,6 +3,7 @@
     "data": {
       "id": 7587084,
       "name": "CORNER",
+      "permalink": "corner-8275",
       "gauge": 20.0,
       "row_gauge": 27.0,
       "craft": {
@@ -42,7 +43,6 @@
       "difficulty_average": 3.6666667,
       "published": "2026/12/01",
       "rating_average": 5.0,
-      "url": "",
       "yardage": 775.0,
       "yarn_weight": {
         "id": 12,
@@ -54,77 +54,9 @@
   },
   {
     "data": {
-      "id": 7586994,
-      "name": "Tern Scarf",
-      "gauge": 19.0,
-      "row_gauge": 40.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 3,
-          "permalink": "unisex"
-        },
-        {
-          "id": 69,
-          "permalink": "ripple"
-        },
-        {
-          "id": 243,
-          "permalink": "square"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 268,
-          "permalink": "video-tutorial"
-        },
-        {
-          "id": 285,
-          "permalink": "worked-flat"
-        },
-        {
-          "id": 306,
-          "permalink": "other-colorwork"
-        },
-        {
-          "id": 311,
-          "permalink": "stripes-colorwork"
-        },
-        {
-          "id": 196,
-          "permalink": "felted"
-        },
-        {
-          "id": 1,
-          "permalink": "male"
-        },
-        {
-          "id": 2,
-          "permalink": "female"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "url": "",
-      "yardage": 601.0,
-      "yarn_weight": {
-        "id": 10,
-        "name": "Sport",
-        "ply": "5",
-        "wpi": "12"
-      }
-    }
-  },
-  {
-    "data": {
       "id": 1255578,
       "name": "Step by Step Sweater",
+      "permalink": "step-by-step-sweater",
       "gauge": 16.0,
       "row_gauge": 20.0,
       "craft": {
@@ -180,7 +112,6 @@
       "difficulty_average": 2.2794828,
       "published": "2022/08/01",
       "rating_average": 4.855027,
-      "url": "",
       "yardage": 738.0,
       "yarn_weight": {
         "id": 1,
@@ -194,6 +125,7 @@
     "data": {
       "id": 7556944,
       "name": "Fall vibes",
+      "permalink": "fall-vibes-2",
       "gauge": 17.0,
       "row_gauge": 24.0,
       "craft": {
@@ -233,7 +165,6 @@
       "difficulty_average": 0.0,
       "published": "2026/09/01",
       "rating_average": 0.0,
-      "url": "",
       "yardage": 656.0,
       "yarn_weight": {
         "id": 1,
@@ -245,8 +176,172 @@
   },
   {
     "data": {
+      "id": 7586994,
+      "name": "Tern Scarf",
+      "permalink": "tern-scarf",
+      "gauge": 19.0,
+      "row_gauge": 40.0,
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 69,
+          "permalink": "ripple"
+        },
+        {
+          "id": 243,
+          "permalink": "square"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 306,
+          "permalink": "other-colorwork"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 196,
+          "permalink": "felted"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 601.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587137,
+      "name": "Lehto Headband",
+      "permalink": "lehto-headband",
+      "gauge": 10.0,
+      "row_gauge": 14.0,
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 301,
+          "permalink": "provisional"
+        }
+      ],
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 137.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587205,
+      "name": "Tiny Elf Village",
+      "permalink": "tiny-elf-village",
+      "gauge": 6.0,
+      "row_gauge": 6.0,
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 4.0,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
       "id": 7521545,
       "name": "Sandok Cable Sweater",
+      "permalink": "sandok-cable-sweater",
       "gauge": 13.0,
       "row_gauge": 15.0,
       "craft": {
@@ -298,7 +393,6 @@
       "difficulty_average": 4.4037266,
       "published": "2026/04/01",
       "rating_average": 4.530488,
-      "url": "",
       "yardage": 1095.0,
       "yarn_weight": {
         "id": 6,
@@ -310,171 +404,9 @@
   },
   {
     "data": {
-      "id": 7587042,
-      "name": "Bareneed",
-      "gauge": 26.0,
-      "row_gauge": 30.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 10,
-          "permalink": "adult"
-        },
-        {
-          "id": 93,
-          "permalink": "collar"
-        },
-        {
-          "id": 127,
-          "permalink": "raglan-sleeve"
-        },
-        {
-          "id": 181,
-          "permalink": "stranded"
-        },
-        {
-          "id": 204,
-          "permalink": "one-piece"
-        },
-        {
-          "id": 205,
-          "permalink": "seamless"
-        },
-        {
-          "id": 206,
-          "permalink": "short-rows"
-        },
-        {
-          "id": 211,
-          "permalink": "top-down"
-        },
-        {
-          "id": 257,
-          "permalink": "positive-ease"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 295,
-          "permalink": "other-edging"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "url": "https://knitjbealedesigns.com/patterns/p/bareneed",
-      "yardage": 1673.0,
-      "yarn_weight": {
-        "id": 5,
-        "name": "Fingering",
-        "ply": "4",
-        "wpi": "14"
-      }
-    }
-  },
-  {
-    "data": {
-      "id": 7587137,
-      "name": "Lehto Headband",
-      "gauge": 10.0,
-      "row_gauge": 14.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 62,
-          "permalink": "lace"
-        },
-        {
-          "id": 207,
-          "permalink": "sideways"
-        },
-        {
-          "id": 265,
-          "permalink": "chart"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 301,
-          "permalink": "provisional"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "url": "",
-      "yardage": 137.0,
-      "yarn_weight": {
-        "id": 11,
-        "name": "DK",
-        "ply": "8",
-        "wpi": "11"
-      }
-    }
-  },
-  {
-    "data": {
-      "id": 7587205,
-      "name": "Tiny Elf Village",
-      "gauge": 6.0,
-      "row_gauge": 6.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 204,
-          "permalink": "one-piece"
-        },
-        {
-          "id": 205,
-          "permalink": "seamless"
-        },
-        {
-          "id": 212,
-          "permalink": "bottom-up"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "url": "",
-      "yardage": 4.0,
-      "yarn_weight": {
-        "id": 13,
-        "name": "Light Fingering",
-        "ply": "3",
-        "wpi": null
-      }
-    }
-  },
-  {
-    "data": {
       "id": 7585537,
       "name": "Sweater No. 34",
+      "permalink": "sweater-no-34",
       "gauge": 22.0,
       "row_gauge": 30.0,
       "craft": {
@@ -534,7 +466,6 @@
       "difficulty_average": 0.0,
       "published": "2026/12/01",
       "rating_average": 0.0,
-      "url": "http://myfavouritethings-knitwear.com/collections/ sweater-no-34",
       "yardage": 1476.0,
       "yarn_weight": {
         "id": 12,
@@ -546,8 +477,78 @@
   },
   {
     "data": {
+      "id": 7587042,
+      "name": "Bareneed",
+      "permalink": "bareneed",
+      "gauge": 26.0,
+      "row_gauge": 30.0,
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 295,
+          "permalink": "other-edging"
+        }
+      ],
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1673.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
       "id": 7587030,
       "name": "Dala Go Round",
+      "permalink": "dala-go-round",
       "gauge": 22.0,
       "row_gauge": 28.0,
       "craft": {
@@ -635,7 +636,6 @@
       "difficulty_average": 0.0,
       "published": "2026/12/01",
       "rating_average": 0.0,
-      "url": "",
       "yardage": 1231.0,
       "yarn_weight": {
         "id": 11,

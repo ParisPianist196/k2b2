@@ -1,5 +1,6 @@
 use crate::errors::KNNError;
 use crate::pattern::ApiPatternData;
+use crate::pattern::PatternItem;
 use crate::pattern::PatternPoint;
 use nabo::KDTree;
 use nabo::simple_point::*;
@@ -13,6 +14,6 @@ pub fn test_stuff() -> () {
     println!("{:?}", neighbour);
 }
 
-pub fn items_to_cloud(items: &Vec<ApiPatternData>) -> Result<Vec<PatternPoint>, KNNError> {
+pub fn items_to_cloud(items: &Vec<PatternItem>) -> Result<Vec<PatternPoint>, KNNError> {
     items.iter().map(|i| Ok(i.to_point()?)).collect()
 }

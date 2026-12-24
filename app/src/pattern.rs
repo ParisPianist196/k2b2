@@ -35,7 +35,8 @@ pub struct PatternWrapper {
 #[derive(Debug, Deserialize, Serialize, Clone)]
 pub struct ApiPatternData {
     id: u32,
-    name: String,
+    pub name: String,
+    pub permalink: String,
     gauge: f32,
     row_gauge: f32,
     craft: Craft,
@@ -43,27 +44,26 @@ pub struct ApiPatternData {
     difficulty_average: f32,
     published: String,
     rating_average: f32,
-    url: String,
     yardage: f32,
     yarn_weight: YarnWeight,
 }
 
-#[derive(Debug, Serialize)]
+#[derive(Debug, Deserialize, Serialize)]
 pub struct PatternItem {
     pub data: ApiPatternData,
 }
 
 pub type PatternPoint = SimplePoint<336>;
 
-impl ApiPatternData {
+impl PatternItem {
     pub fn to_point(&self) -> Result<PatternPoint, KNNError> {
         let mut data = [NotNan::new(0.0f32).map_err(|e| KNNError::NaNUnwrap(0, e))?; 336];
-        data[0] = NotNan::new(self.gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
-        data[1] = NotNan::new(self.row_gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
-        data[2] = NotNan::new(self.craft.id as f32)
+        data[0] = NotNan::new(self.data.gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
+        data[1] = NotNan::new(self.data.row_gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
+        data[2] = NotNan::new(self.data.craft.id as f32)
             .map_err(|e: nabo::FloatIsNan| KNNError::NaNUnwrap(0, e))?;
 
-        for atr in &self.pattern_attributes {
+        for atr in &self.data.pattern_attributes {
             data[atr.id as usize] =
                 NotNan::new(1f32).map_err(|e| KNNError::NaNUnwrap(atr.id, e))?;
         }

@@ -43,12 +43,26 @@ async fn fetch_and_write_patterns() -> Result<(), String> {
 
 #[tokio::main]
 async fn main() -> Result<(), String> {
-    fetch_and_write_patterns().await?;
-    // let cloud = items_to_cloud(&items).map_err(e_fn)?;
-    // let query = items[0].to_point().map_err(e_fn)?;
+    // fetch_and_write_patterns().await?;
+    let items: Vec<PatternItem> =
+        serde_json::from_str(&fs::read_to_string("./src/data/final.json").unwrap()).unwrap();
+    let cloud = items_to_cloud(&items).map_err(e_fn)?;
+    let query_item = &items[4];
+    let query = query_item.to_point().map_err(e_fn)?;
 
-    // let tree = KDTree::new(&cloud);
-    // let neighbour = tree.knn(3, &query);
-    // println!("{:?}", items[neighbour[0].index as usize]);
+    let tree = KDTree::new(&cloud);
+    let neighbour = tree.knn(4, &query);
+
+    println!(
+        "Querying against {:?}, https://www.ravelry.com/patterns/library/{:?}",
+        query_item.data.name, query_item.data.permalink
+    );
+
+    for i in neighbour {
+        println!(
+            "{:?}, https://www.ravelry.com/patterns/library/{:?}",
+            items[i.index as usize].data.name, items[i.index as usize].data.permalink
+        );
+    }
     Ok(())
 }
