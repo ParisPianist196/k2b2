@@ -1,7 +1,7 @@
 use crate::errors::RavelryError;
 use crate::helpers::attribute_helpers::AttributeWrapper;
-use crate::pattern::{PatternFullItem, PatternFullListItem, PatternList};
-use futures::{StreamExt, stream};
+use crate::pattern::{ApiPatternItemWrapper, ApiPatternWrapper, PatternItem};
+use futures::{StreamExt, TryStreamExt, stream};
 use reqwest::Client;
 use serde::de::DeserializeOwned;
 use std::env;
@@ -37,26 +37,22 @@ impl RavelryClient {
         Ok(fs::read_to_string("./src/data/patterns.json")?)
     }
 
-    pub async fn parse_pattern_items(
+    pub async fn get_patterns_by_id_from_api(
         &self,
-        pattern_list: PatternList,
-    ) -> Result<Vec<PatternFullListItem>, RavelryError> {
-        let full_list = stream::iter(pattern_list.patterns)
-            .map(|item| async move { self.get_pattern(item.id).await })
+        pattern_list: ApiPatternWrapper,
+    ) -> Result<Vec<PatternItem>, RavelryError> {
+        Ok(stream::iter(pattern_list.patterns)
+            .map(|item| async move {
+                let data = self.get_pattern(item.id).await?;
+
+                Ok::<PatternItem, RavelryError>(PatternItem { data: data.pattern })
+            })
             .buffer_unordered(10)
-            .collect::<Vec<_>>()
-            .await;
-
-        let final_list: Vec<PatternFullListItem> = full_list
-            .iter()
-            .map(|res| res.as_ref().unwrap())
-            .map(|item| item.pattern.clone())
-            .collect();
-
-        Ok(final_list)
+            .try_collect::<Vec<_>>()
+            .await?)
     }
 
-    pub async fn get_pattern(&self, id: u32) -> Result<PatternFullItem, RavelryError> {
+    pub async fn get_pattern(&self, id: u32) -> Result<ApiPatternItemWrapper, RavelryError> {
         Ok(self
             .get_from_api(
                 format!(
@@ -68,7 +64,7 @@ impl RavelryClient {
             .await?)
     }
 
-    pub async fn get_patterns(&self) -> Result<PatternList, RavelryError> {
+    pub async fn get_patterns(&self) -> Result<ApiPatternWrapper, RavelryError> {
         let params = Some(vec![("page_size", "10")]);
         Ok(self
             .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
@@ -111,8 +107,8 @@ impl RavelryClient {
         Ok(pattern)
     }
 
-    pub fn save_list_to_file(final_list: &Vec<PatternFullListItem>) -> Result<(), RavelryError> {
-        let json = serde_json::to_string_pretty(final_list).unwrap();
-        Ok(fs::write("final.json", json)?)
-    }
+    // pub fn save_list_to_file(final_list: &Vec<PatternItem>) -> Result<(), RavelryError> {
+    //     let json = serde_json::to_string_pretty(final_list).unwrap();
+    //     Ok(fs::write("final.json", json)?)
+    // }
 }

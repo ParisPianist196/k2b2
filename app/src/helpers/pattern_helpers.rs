@@ -1,16 +1,9 @@
 use std::fs;
 
-use crate::{extract::RavelryClient, helpers::util::e_fn};
+use crate::pattern::{ApiPatternData, ApiPatternWrapper, PatternWrapper};
 
-pub async fn get_patterns_from_api_and_save_to_file() -> Result<(), String> {
-    let r_client = RavelryClient::build().await.map_err(e_fn)?;
-    let list = r_client.get_patterns().await.map_err(e_fn)?;
-    let items = r_client.parse_pattern_items(list).await.map_err(e_fn)?;
-
-    fs::write(
-        "./src/data/final.json",
-        serde_json::to_string_pretty(&items).map_err(e_fn)?,
-    )
-    .unwrap();
-    Ok(())
+pub fn parse_patterns_json_to_pattern_item() -> Vec<ApiPatternData> {
+    serde_json::from_str::<PatternWrapper>(&fs::read_to_string("./src/data/patterns.json").unwrap())
+        .unwrap()
+        .patterns
 }

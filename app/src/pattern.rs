@@ -4,43 +4,58 @@ use serde::{Deserialize, Serialize};
 use crate::errors::KNNError;
 
 #[derive(Debug, Deserialize)]
-pub struct PatternList {
-    pub patterns: Vec<PatternListItem>,
+pub struct ApiPatternWrapper {
+    pub patterns: Vec<ApiPatternItem>,
 }
 
 #[derive(Debug, Deserialize)]
-pub struct PatternListItem {
+pub struct ApiPatternItem {
     pub id: u32,
-}
-
-#[derive(Debug, Deserialize)]
-pub struct PatternFullItem {
-    pub pattern: PatternFullListItem,
-}
-
-#[derive(Debug, Deserialize, Serialize, Clone)]
-pub struct PatternFullListItem {
-    id: u32,
-    name: String,
-    url: String,
-    gauge: f32,
-    row_gauge: f32,
-    craft: Craft,
-    pattern_attributes: Vec<Attribute>,
-    pattern_sources: Option<PatternSources>,
 }
 
 #[derive(Debug, Deserialize, Serialize, Clone)]
 pub struct PatternSources {
-    popularity: f32,
-    price: f32,
+    popularity: Option<f32>,
+    price: Option<f32>,
     publication_date: String,
     author: String,
+    url: String,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct ApiPatternItemWrapper {
+    pub pattern: ApiPatternData,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct PatternWrapper {
+    pub patterns: Vec<ApiPatternData>,
+}
+
+#[derive(Debug, Deserialize, Serialize, Clone)]
+pub struct ApiPatternData {
+    id: u32,
+    name: String,
+    gauge: f32,
+    row_gauge: f32,
+    craft: Craft,
+    pattern_attributes: Vec<Attribute>,
+    difficulty_average: f32,
+    published: String,
+    rating_average: f32,
+    url: String,
+    yardage: f32,
+    yarn_weight: YarnWeight,
+}
+
+#[derive(Debug, Serialize)]
+pub struct PatternItem {
+    pub data: ApiPatternData,
 }
 
 pub type PatternPoint = SimplePoint<336>;
 
-impl PatternFullListItem {
+impl ApiPatternData {
     pub fn to_point(&self) -> Result<PatternPoint, KNNError> {
         let mut data = [NotNan::new(0.0f32).map_err(|e| KNNError::NaNUnwrap(0, e))?; 336];
         data[0] = NotNan::new(self.gauge).map_err(|e| KNNError::NaNUnwrap(0, e))?;
@@ -73,4 +88,12 @@ pub struct Attribute {
 pub struct Designer {
     id: u32,
     name: String,
+}
+
+#[derive(Debug, Deserialize, Serialize, Clone)]
+pub struct YarnWeight {
+    id: u32,
+    name: String,
+    ply: Option<String>,
+    wpi: Option<String>,
 }

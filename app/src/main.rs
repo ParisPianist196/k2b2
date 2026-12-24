@@ -1,38 +1,54 @@
 pub mod errors;
-pub mod extract;
 pub mod helpers;
 pub mod pattern;
+pub mod ravelry_client;
 pub mod transform;
+
+use std::fs;
 
 use nabo::KDTree;
 use tokio;
 
 use crate::{
-    extract::RavelryClient,
-    helpers::{pattern_helpers::get_patterns_from_api_and_save_to_file, util::e_fn},
-    pattern::PatternList,
-    transform::{get_pattern_full_list_from_file, items_to_cloud},
+    helpers::util::e_fn,
+    pattern::{ApiPatternData, PatternItem},
+    ravelry_client::RavelryClient,
+    transform::items_to_cloud,
 };
+
+async fn fetch_initial_10_patterns_from_api(
+    r_client: &RavelryClient,
+) -> Result<Vec<PatternItem>, String> {
+    let pattern_list = r_client.get_patterns().await.map_err(e_fn)?;
+    r_client
+        .get_patterns_by_id_from_api(pattern_list)
+        .await
+        .map_err(e_fn)
+}
+
+fn write_10_patterns_to_final_json(items: Vec<PatternItem>) {
+    fs::write(
+        "./src/data/final.json",
+        &&serde_json::to_string_pretty(&items).unwrap(),
+    )
+    .unwrap();
+}
+
+async fn fetch_and_write_patterns() -> Result<(), String> {
+    let ravelry_client = RavelryClient::build().await.map_err(e_fn)?;
+    let patterns = fetch_initial_10_patterns_from_api(&ravelry_client).await?;
+    write_10_patterns_to_final_json(patterns);
+    Ok(())
+}
 
 #[tokio::main]
 async fn main() -> Result<(), String> {
-    get_patterns_from_api_and_save_to_file().await?;
+    fetch_and_write_patterns().await?;
+    // let cloud = items_to_cloud(&items).map_err(e_fn)?;
+    // let query = items[0].to_point().map_err(e_fn)?;
 
-    let r_client = RavelryClient::build().await.map_err(e_fn)?;
-    let list = get_pattern_full_list_from_file().map_err(e_fn)?;
-    let pattern_item_list: PatternList = serde_json::from_str(&list).map_err(e_fn)?;
-    let items = r_client
-        .parse_pattern_items(pattern_item_list)
-        .await
-        .map_err(e_fn)?;
-
-    let cloud = items_to_cloud(&items).map_err(e_fn)?;
-    let query = items[0].to_point().map_err(e_fn)?;
-
-    let tree = KDTree::new(&cloud);
-    let neighbour = tree.knn(3, &query);
-    println!("{:?}", items[neighbour[0].index as usize]);
-    // r_client.get_attributes().await.map_err(e_fn)?;
-    // parse_attributes().map_err(e_fn)?;
+    // let tree = KDTree::new(&cloud);
+    // let neighbour = tree.knn(3, &query);
+    // println!("{:?}", items[neighbour[0].index as usize]);
     Ok(())
 }
