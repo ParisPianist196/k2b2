@@ -1,4 +1,4 @@
-use std::num::ParseFloatError;
+use std::{env::VarError, num::ParseFloatError};
 
 use chrono::ParseError;
 use thiserror::Error;
@@ -14,7 +14,7 @@ pub enum RavelryError {
     #[error("File error: {0}")]
     FileError(#[from] std::io::Error),
 
-    #[error("File error: {0}")]
+    #[error("JSON error: {0}")]
     JsonError(#[from] serde_json::Error),
 }
 
@@ -25,4 +25,10 @@ pub enum PatternError {
 
     #[error("Parse Float Error error: {0}")]
     ParseFloatErr(#[from] ParseFloatError),
+}
+
+#[derive(Debug, Error)]
+pub enum RoutesError {
+    #[error("Unable to get env var: {0}")]
+    EnvVarError(#[from] VarError),
 }
