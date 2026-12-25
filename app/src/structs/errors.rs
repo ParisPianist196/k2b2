@@ -1,4 +1,3 @@
-use nabo::FloatIsNan;
 use thiserror::Error;
 
 #[derive(Debug, Error)]
@@ -17,7 +16,4 @@ pub enum RavelryError {
 }
 
 #[derive(Debug, Error)]
-pub enum KNNError {
-    #[error("NaN Unwrap failed for id {0}: {1}")]
-    NaNUnwrap(u32, FloatIsNan),
-}
+pub enum PatternError {}

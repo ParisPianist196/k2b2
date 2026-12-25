@@ -1,41 +1,67 @@
 pub mod clients;
 pub mod helpers;
 pub mod structs;
-use crate::structs::pattern::{PatternItem, PatternPoint};
+use crate::{
+    clients::qdrant_client::{COLLECTION, test},
+    structs::pattern::{PatternItem, VECTOR_SIZE},
+};
 use std::fs;
 
-use nabo::KDTree;
+use qdrant_client::{
+    Qdrant,
+    qdrant::{
+        CreateCollectionBuilder, Distance, PointStruct, QueryPointsBuilder, UpsertPointsBuilder,
+        VectorParamsBuilder,
+    },
+};
 use tokio;
 
 use crate::helpers::util::e_fn;
 
 #[tokio::main]
 async fn main() -> Result<(), String> {
-    // fetch_and_write_patterns().await?;
+    let client = Qdrant::from_url("http://localhost:6334")
+        .build()
+        .map_err(e_fn)?;
+
+    // client.delete_collection("test_collection").await.unwrap();
+    // client
+    //     .delete_collection("ravelry_collection")
+    //     .await
+    //     .unwrap();
+    // client
+    //     .create_collection(
+    //         CreateCollectionBuilder::new("ravelry_collection")
+    //             .vectors_config(VectorParamsBuilder::new(VECTOR_SIZE as u64, Distance::Dot)),
+    //     )
+    //     .await
+    //     .map_err(e_fn)?;
+
     let items: Vec<PatternItem> =
         serde_json::from_str(&fs::read_to_string("./src/data/final.json").unwrap()).unwrap();
 
-    let cloud: Vec<PatternPoint> = items
-        .iter()
-        .map(|i| i.to_point())
-        .collect::<Result<Vec<_>, _>>()
+    // let points: Vec<PointStruct> = items
+    //     .iter()
+    //     .map(|i| i.to_qdrant_point())
+    //     .collect::<Result<Vec<_>, _>>()
+    //     .map_err(e_fn)?;
+
+    // let response = client
+    //     .upsert_points(UpsertPointsBuilder::new("ravelry_collection", points).wait(true))
+    //     .await
+    //     .map_err(e_fn);
+
+    // dbg!(response).unwrap();
+
+    let search_result = client
+        .query(
+            QueryPointsBuilder::new(COLLECTION)
+                .query(items[0].get_vec().map_err(e_fn)?)
+                .limit(3),
+        )
+        .await
         .map_err(e_fn)?;
-    let query_item = &items[20];
-    let query = query_item.to_point().map_err(e_fn)?;
 
-    let tree = KDTree::new(&cloud);
-    let neighbour = tree.knn(4, &query);
-
-    println!(
-        "Querying against {:?}, https://www.ravelry.com/patterns/library/{:?}",
-        query_item.data.name, query_item.data.permalink
-    );
-
-    for i in neighbour {
-        println!(
-            "{:?}, https://www.ravelry.com/patterns/library/{:?}",
-            items[i.index as usize].data.name, items[i.index as usize].data.permalink
-        );
-    }
+    dbg!(search_result);
     Ok(())
 }

@@ -1,7 +1,9 @@
-use nabo::{NotNan, simple_point::SimplePoint};
+use qdrant_client::qdrant::PointStruct;
 use serde::{Deserialize, Serialize};
 
-use crate::structs::errors::KNNError;
+use crate::structs::errors::PatternError;
+
+pub const VECTOR_SIZE: usize = 336;
 
 #[derive(Debug, Deserialize)]
 pub struct ApiPatternWrapper {
@@ -54,24 +56,26 @@ pub struct PatternItem {
     pub data: ApiPatternData,
 }
 
-pub type PatternPoint = SimplePoint<336>;
-
 impl PatternItem {
-    pub fn to_point(&self) -> Result<PatternPoint, KNNError> {
-        let mut data = [NotNan::new(0.0f32).map_err(|e| KNNError::NaNUnwrap(0, e))?; 336];
-        data[0] =
-            NotNan::new(self.data.gauge.unwrap_or(0f32)).map_err(|e| KNNError::NaNUnwrap(0, e))?;
-        data[1] = NotNan::new(self.data.row_gauge.unwrap_or(0f32))
-            .map_err(|e| KNNError::NaNUnwrap(0, e))?;
-        data[2] = NotNan::new(self.data.craft.id as f32)
-            .map_err(|e: nabo::FloatIsNan| KNNError::NaNUnwrap(0, e))?;
+    pub fn get_vec(&self) -> Result<Vec<f32>, PatternError> {
+        let mut data = vec![0.0f32; VECTOR_SIZE];
+        data[0] = self.data.gauge.unwrap_or(0f32);
+        data[1] = self.data.row_gauge.unwrap_or(0f32);
+        data[2] = self.data.craft.id as f32;
 
         for atr in &self.data.pattern_attributes {
-            data[atr.id as usize] =
-                NotNan::new(1f32).map_err(|e| KNNError::NaNUnwrap(atr.id, e))?;
+            data[atr.id as usize] = 1f32
         }
 
-        Ok(SimplePoint(data))
+        Ok(data)
+    }
+
+    pub fn to_qdrant_point(&self) -> Result<PointStruct, PatternError> {
+        Ok(PointStruct::new(
+            self.data.id as u64,
+            self.get_vec()?,
+            [("name", self.data.name.clone().into())],
+        ))
     }
 }
 
