@@ -38,7 +38,7 @@ pub struct PatternWrapper {
 
 #[derive(Debug, Deserialize, Serialize, Clone)]
 pub struct ApiPatternData {
-    id: u32,
+    pub id: u32,
     pub name: String,
     pub permalink: String,
     craft: Craft,

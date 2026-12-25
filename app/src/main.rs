@@ -11,7 +11,7 @@ use qdrant_client::{
     Qdrant,
     qdrant::{
         CreateCollectionBuilder, Distance, PointStruct, QueryPointsBuilder, UpsertPointsBuilder,
-        VectorParamsBuilder,
+        VectorParamsBuilder, point_id::PointIdOptions,
     },
 };
 use tokio;
@@ -51,16 +51,34 @@ async fn main() -> Result<(), String> {
     //     .map_err(e_fn);
 
     // dbg!(response).unwrap();
+    const QUERY_IDX: usize = 0;
 
     let search_result = client
         .query(
             QueryPointsBuilder::new(COLLECTION)
-                .query(items[0].get_vec().map_err(e_fn)?)
+                .query(items[QUERY_IDX].get_vec().map_err(e_fn)?)
                 .limit(3),
         )
         .await
         .map_err(e_fn)?;
 
-    dbg!(search_result);
+    println!(
+        "Querying index {:?} named {:?}",
+        QUERY_IDX, items[QUERY_IDX].data.name
+    );
+
+    for res in search_result.result {
+        let id = res
+            .id
+            .as_ref()
+            .and_then(|id| id.point_id_options.as_ref())
+            .and_then(|id| match id {
+                PointIdOptions::Num(n) => Some(n),
+                _ => None,
+            })
+            .unwrap();
+        let found = items.iter().find(|i| i.data.id as u64 == *id);
+        println!("{:?}", found.unwrap().data.name)
+    }
     Ok(())
 }
