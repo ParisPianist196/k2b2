@@ -64,8 +64,9 @@ impl RavelryClient {
             .await?)
     }
 
-    pub async fn get_patterns(&self) -> Result<ApiPatternWrapper, RavelryError> {
-        let params = Some(vec![("page_size", "10")]);
+    pub async fn get_patterns(&self, n: usize) -> Result<ApiPatternWrapper, RavelryError> {
+        let n_str = n.to_string();
+        let params = Some(vec![("page_size", n_str.as_str())]);
         Ok(self
             .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
             .await?)
@@ -102,9 +103,14 @@ impl RavelryClient {
             return Err(RavelryError::NotFound(url));
         }
 
-        let pattern = response.error_for_status()?.json::<T>().await?;
+        let response = response.error_for_status()?;
 
-        Ok(pattern)
+        let body = response.text().await?;
+        println!("API response body: {}", body);
+
+        let item = serde_json::from_str::<T>(&body)?;
+
+        Ok(item)
     }
 
     // pub fn save_list_to_file(final_list: &Vec<PatternItem>) -> Result<(), RavelryError> {

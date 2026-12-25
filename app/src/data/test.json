@@ -1,0 +1,274 @@
+{
+  "pattern": {
+    "comments_count": 8,
+    "created_at": "2026/12/23 16:00:35 -0500",
+    "currency": null,
+    "difficulty_average": 0,
+    "difficulty_count": null,
+    "downloadable": true,
+    "favorites_count": 342,
+    "free": true,
+    "gauge": 10.0,
+    "gauge_divisor": 2,
+    "gauge_pattern": "",
+    "gauge_repeats": null,
+    "generally_available": "2026/12/23 16:00:35 -0500",
+    "has_uk_terminology": null,
+    "has_us_terminology": null,
+    "id": 7587150,
+    "name": "Dungeon Crawler Carl Beanie",
+    "pdf_url": "",
+    "permalink": "dungeon-crawler-carl-beanie",
+    "price": null,
+    "projects_count": 2,
+    "published": "2026/12/01",
+    "queued_projects_count": 32,
+    "rating_average": 0,
+    "rating_count": null,
+    "row_gauge": null,
+    "updated_at": "2026/12/23 19:23:45 -0500",
+    "url": "",
+    "yardage": null,
+    "yardage_max": null,
+    "yarn_list_type": 1,
+    "personal_attributes": null,
+    "sizes_available": "Adult",
+    "product_id": 1122162,
+    "unlisted_product_ids": null,
+    "currency_symbol": null,
+    "ravelry_download": true,
+    "download_location": {
+      "type": "ravelry",
+      "free": true,
+      "url": "http://www.ravelry.com/dls/124425/1122162"
+    },
+    "pdf_in_library": false,
+    "volumes_in_library": null,
+    "gauge_description": "10 stitches  = 2 inches",
+    "yarn_weight_description": "Worsted (9 wpi)",
+    "yardage_description": " yards",
+    "pattern_needle_sizes": [
+      {
+        "id": 8,
+        "us": "8 ",
+        "metric": 5.0,
+        "us_steel": null,
+        "crochet": false,
+        "knitting": true,
+        "hook": "H",
+        "name": "US 8  - 5.0 mm",
+        "pretty_metric": "5"
+      },
+      {
+        "id": 9,
+        "us": "9 ",
+        "metric": 5.5,
+        "us_steel": null,
+        "crochet": false,
+        "knitting": true,
+        "hook": "I",
+        "name": "US 9  - 5.5 mm",
+        "pretty_metric": "5.5"
+      }
+    ],
+    "notes_html": "\n<p>CO 88sts</p>\n\n<p>Sharing for free as I am not a pattern designer and this has not been tested. I came out with a gauge of 10sts to 2.25 inches I used ladder backs and jogless joins, as there are some wide spans and designs carried through the end of the round.</p>\n\n<p>Co 88sts</p>\n\n<p>Smaller needle for the 1x1 rib, then switch to larger needles.</p>\n",
+    "notes": "CO 88sts\r\n\r\nSharing for free as I am not a pattern designer and this has not been tested. I came out with a gauge of 10sts to 2.25 inches I used ladder backs and jogless joins, as there are some wide spans and designs carried through the end of the round. \r\n\r\nCo 88sts\r\n\r\nSmaller needle for the 1x1 rib, then switch to larger needles.\r\n ",
+    "languages": [
+      {
+        "code": "en",
+        "id": 1,
+        "name": "English",
+        "permalink": "en",
+        "short_name": "English",
+        "universal": false
+      }
+    ],
+    "packs": [
+      {
+        "id": 147176939,
+        "primary_pack_id": null,
+        "project_id": null,
+        "skeins": null,
+        "stash_id": null,
+        "total_grams": null,
+        "total_meters": null,
+        "total_ounces": null,
+        "total_yards": null,
+        "yarn_id": 2085,
+        "yarn_name": "Lion Brand Wool Ease Solids, Heathers, Twists",
+        "yarn_weight": {
+          "crochet_gauge": null,
+          "id": 12,
+          "knit_gauge": "20",
+          "max_gauge": null,
+          "min_gauge": null,
+          "name": "Worsted",
+          "ply": "10",
+          "wpi": "9"
+        },
+        "colorway": null,
+        "shop_name": null,
+        "yarn": {
+          "permalink": "lion-brand-wool-ease-solids-heathers-twists",
+          "id": 2085,
+          "name": "Wool Ease Solids, Heathers, Twists",
+          "yarn_company_name": "Lion Brand",
+          "yarn_company_id": 99
+        },
+        "quantity_description": null,
+        "personal_name": null,
+        "dye_lot": null,
+        "color_family_id": null,
+        "grams_per_skein": null,
+        "yards_per_skein": null,
+        "meters_per_skein": null,
+        "ounces_per_skein": null,
+        "prefer_metric_weight": true,
+        "prefer_metric_length": false,
+        "shop_id": null,
+        "thread_size": null,
+        "purchased_date": null
+      }
+    ],
+    "printings": [
+      {
+        "created_at": "2026/12/23 16:00:35 -0500",
+        "id": 2646474,
+        "pattern_id": 7587150,
+        "pattern_not_available": false,
+        "primary_source": false,
+        "pattern_source": {
+          "amazon_rating": null,
+          "amazon_url": null,
+          "author": "Katelyn",
+          "id": 406839,
+          "list_price": null,
+          "name": "EndoraFinnRush's Ravelry Store",
+          "out_of_print": false,
+          "pattern_source_type_id": 7,
+          "patterns_count": 1,
+          "permalink": "endorafinnrushs-ravelry-store",
+          "price": null,
+          "shelf_image_path": null,
+          "url": "http://www.ravelry.com/stores/endorafinnrush-designs",
+          "pattern_source_type": {
+            "id": 7,
+            "name": "Ravelry Store",
+            "requires_url": false,
+            "long_name": "Ravelry Store",
+            "can_add_to_library": false
+          }
+        }
+      }
+    ],
+    "yarn_weight": {
+      "crochet_gauge": null,
+      "id": 12,
+      "knit_gauge": "20",
+      "max_gauge": null,
+      "min_gauge": null,
+      "name": "Worsted",
+      "ply": "10",
+      "wpi": "9"
+    },
+    "craft": { "id": 2, "name": "Knitting", "permalink": "knitting" },
+    "pattern_categories": [
+      {
+        "id": 413,
+        "name": "Beanie, Toque",
+        "permalink": "beanie-toque",
+        "parent": {
+          "id": 411,
+          "name": "Hat",
+          "permalink": "hat",
+          "parent": {
+            "id": 337,
+            "name": "Accessories",
+            "permalink": "accessories",
+            "parent": {
+              "id": 301,
+              "name": "Categories",
+              "permalink": "categories"
+            }
+          }
+        }
+      }
+    ],
+    "pattern_attributes": [{ "id": 181, "permalink": "stranded" }],
+    "pattern_author": {
+      "crochet_pattern_count": 0,
+      "favorites_count": 2,
+      "id": 171963,
+      "knitting_pattern_count": 1,
+      "name": "EndoraFinnRush",
+      "patterns_count": 1,
+      "permalink": "endorafinnrush",
+      "notes": null,
+      "notes_html": null,
+      "users": [
+        {
+          "fave_curse": "",
+          "first_name": "Katelyn",
+          "id": 59597,
+          "location": "Colorado",
+          "username": "EndoraFinnRush",
+          "tiny_photo_url": "https://avatars-d.ravelrycache.com/chipmunky55/814849504/48387066_948471675357865_8979862024125153280_o_tiny.jpg",
+          "small_photo_url": "https://avatars-d.ravelrycache.com/chipmunky55/814849504/48387066_948471675357865_8979862024125153280_o_small.jpg",
+          "photo_url": "https://avatars-d.ravelrycache.com/chipmunky55/814849504/48387066_948471675357865_8979862024125153280_o_large.jpg",
+          "large_photo_url": "https://avatars-d.ravelrycache.com/chipmunky55/814849504/48387066_948471675357865_8979862024125153280_o_xlarge.jpg",
+          "about_me": "Forgive the ancient project pics, before smartphones were a thing. My mom taught me to knit back in 2008 and I learned to crochet in 2022, as I fell in love with the Cratfy Intentions patterns and had to make them. Now I make a mix of things, but often crochet creations for my oldest child. ",
+          "about_me_html": "\n<p>Forgive the ancient project pics, before smartphones were a thing. My mom taught me to knit back in 2008 and I learned to crochet in 2022, as I fell in love with the Cratfy Intentions patterns and had to make them. Now I make a mix of things, but often crochet creations for my oldest child.</p>\n",
+          "profile_country_code": "US",
+          "user_sites": [],
+          "fave_colors": "Green & Black"
+        }
+      ]
+    },
+    "photos": [
+      {
+        "id": 154458529,
+        "sort_order": 1,
+        "user_id": 59597,
+        "x_offset": -2,
+        "y_offset": -1,
+        "square_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_square.jpg",
+        "medium_url": "https://images4-h.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_medium.jpg",
+        "thumbnail_url": "https://images4-h.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_thumbnail.jpg",
+        "small_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_small_best_fit.jpg",
+        "flickr_url": null,
+        "shelved_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_shelved.jpg",
+        "medium2_url": "https://images4-a.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_medium2.jpg",
+        "small2_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191195396/20261223_121246_small2.jpg",
+        "caption": null,
+        "caption_html": null,
+        "copyright_holder": null,
+        "aspect_ratio": 1.0197578075207139
+      },
+      {
+        "id": 154462835,
+        "sort_order": 2,
+        "user_id": 59597,
+        "x_offset": -35,
+        "y_offset": -1,
+        "square_url": "https://images4-h.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_square.jpg",
+        "medium_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_medium.jpg",
+        "thumbnail_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_thumbnail.jpg",
+        "small_url": "https://images4-h.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_small.jpg",
+        "flickr_url": null,
+        "shelved_url": "https://images4-g.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_shelved.jpg",
+        "medium2_url": "https://images4-a.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_medium2.jpg",
+        "small2_url": "https://images4-h.ravelrycache.com/uploads/EndoraFinnRush/1191231482/20261223_134355_small2.jpg",
+        "caption": null,
+        "caption_html": null,
+        "copyright_holder": null,
+        "aspect_ratio": 1.4072119613016711
+      }
+    ],
+    "pattern_type": {
+      "clothing": true,
+      "id": 3,
+      "name": "Hat",
+      "permalink": "hat"
+    }
+  }
+}

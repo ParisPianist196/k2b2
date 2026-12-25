@@ -1,54 +1,103 @@
 [
   {
     "data": {
-      "id": 7587084,
-      "name": "CORNER",
-      "permalink": "corner-8275",
-      "gauge": 20.0,
-      "row_gauge": 27.0,
+      "id": 7587137,
+      "name": "Lehto Headband",
+      "permalink": "lehto-headband",
       "craft": {
         "id": 2,
         "name": "Knitting"
       },
       "pattern_attributes": [
         {
-          "id": 3,
-          "permalink": "unisex"
+          "id": 62,
+          "permalink": "lace"
         },
         {
-          "id": 9,
-          "permalink": "teen"
+          "id": 207,
+          "permalink": "sideways"
         },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 301,
+          "permalink": "provisional"
+        }
+      ],
+      "gauge": 10.0,
+      "row_gauge": 14.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 137.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7556944,
+      "name": "Fall vibes",
+      "permalink": "fall-vibes-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
         {
           "id": 10,
           "permalink": "adult"
         },
         {
-          "id": 13,
-          "permalink": "petite"
+          "id": 62,
+          "permalink": "lace"
         },
         {
-          "id": 14,
-          "permalink": "plus"
+          "id": 204,
+          "permalink": "one-piece"
         },
         {
-          "id": 21,
-          "permalink": "tall"
+          "id": 205,
+          "permalink": "seamless"
         },
         {
-          "id": 257,
-          "permalink": "positive-ease"
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
         }
       ],
-      "difficulty_average": 3.6666667,
-      "published": "2026/12/01",
-      "rating_average": 5.0,
-      "yardage": 775.0,
+      "gauge": 17.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2026/09/01",
+      "rating_average": 0.0,
+      "yardage": 656.0,
       "yarn_weight": {
-        "id": 12,
-        "name": "Worsted",
+        "id": 1,
+        "name": "Aran",
         "ply": "10",
-        "wpi": "9"
+        "wpi": "8"
       }
     }
   },
@@ -57,8 +106,6 @@
       "id": 1255578,
       "name": "Step by Step Sweater",
       "permalink": "step-by-step-sweater",
-      "gauge": 16.0,
-      "row_gauge": 20.0,
       "craft": {
         "id": 2,
         "name": "Knitting"
@@ -109,6 +156,8 @@
           "permalink": "written-pattern"
         }
       ],
+      "gauge": 16.0,
+      "row_gauge": 20.0,
       "difficulty_average": 2.2794828,
       "published": "2022/08/01",
       "rating_average": 4.855027,
@@ -123,64 +172,9 @@
   },
   {
     "data": {
-      "id": 7556944,
-      "name": "Fall vibes",
-      "permalink": "fall-vibes-2",
-      "gauge": 17.0,
-      "row_gauge": 24.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 10,
-          "permalink": "adult"
-        },
-        {
-          "id": 62,
-          "permalink": "lace"
-        },
-        {
-          "id": 204,
-          "permalink": "one-piece"
-        },
-        {
-          "id": 205,
-          "permalink": "seamless"
-        },
-        {
-          "id": 265,
-          "permalink": "chart"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 285,
-          "permalink": "worked-flat"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/09/01",
-      "rating_average": 0.0,
-      "yardage": 656.0,
-      "yarn_weight": {
-        "id": 1,
-        "name": "Aran",
-        "ply": "10",
-        "wpi": "8"
-      }
-    }
-  },
-  {
-    "data": {
       "id": 7586994,
       "name": "Tern Scarf",
       "permalink": "tern-scarf",
-      "gauge": 19.0,
-      "row_gauge": 40.0,
       "craft": {
         "id": 2,
         "name": "Knitting"
@@ -231,6 +225,8 @@
           "permalink": "female"
         }
       ],
+      "gauge": 19.0,
+      "row_gauge": 40.0,
       "difficulty_average": 0.0,
       "published": "2026/12/01",
       "rating_average": 0.0,
@@ -245,60 +241,9 @@
   },
   {
     "data": {
-      "id": 7587137,
-      "name": "Lehto Headband",
-      "permalink": "lehto-headband",
-      "gauge": 10.0,
-      "row_gauge": 14.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 62,
-          "permalink": "lace"
-        },
-        {
-          "id": 207,
-          "permalink": "sideways"
-        },
-        {
-          "id": 265,
-          "permalink": "chart"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 301,
-          "permalink": "provisional"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "yardage": 137.0,
-      "yarn_weight": {
-        "id": 11,
-        "name": "DK",
-        "ply": "8",
-        "wpi": "11"
-      }
-    }
-  },
-  {
-    "data": {
       "id": 7587205,
       "name": "Tiny Elf Village",
       "permalink": "tiny-elf-village",
-      "gauge": 6.0,
-      "row_gauge": 6.0,
       "craft": {
         "id": 2,
         "name": "Knitting"
@@ -325,6 +270,8 @@
           "permalink": "in-the-round"
         }
       ],
+      "gauge": 6.0,
+      "row_gauge": 6.0,
       "difficulty_average": 0.0,
       "published": "2026/12/01",
       "rating_average": 0.0,
@@ -339,112 +286,25 @@
   },
   {
     "data": {
-      "id": 7521545,
-      "name": "Sandok Cable Sweater",
-      "permalink": "sandok-cable-sweater",
-      "gauge": 13.0,
-      "row_gauge": 15.0,
+      "id": 7392714,
+      "name": "Sophie Hood",
+      "permalink": "sophie-hood",
       "craft": {
         "id": 2,
         "name": "Knitting"
       },
       "pattern_attributes": [
-        {
-          "id": 10,
-          "permalink": "adult"
-        },
-        {
-          "id": 11,
-          "permalink": "oversized"
-        },
-        {
-          "id": 56,
-          "permalink": "cables"
-        },
-        {
-          "id": 211,
-          "permalink": "top-down"
-        },
-        {
-          "id": 257,
-          "permalink": "positive-ease"
-        },
-        {
-          "id": 265,
-          "permalink": "chart"
-        },
-        {
-          "id": 267,
-          "permalink": "written-pattern"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 2,
-          "permalink": "female"
-        },
-        {
-          "id": 14,
-          "permalink": "plus"
-        }
-      ],
-      "difficulty_average": 4.4037266,
-      "published": "2026/04/01",
-      "rating_average": 4.530488,
-      "yardage": 1095.0,
-      "yarn_weight": {
-        "id": 6,
-        "name": "Super Bulky",
-        "ply": null,
-        "wpi": "5-6"
-      }
-    }
-  },
-  {
-    "data": {
-      "id": 7585537,
-      "name": "Sweater No. 34",
-      "permalink": "sweater-no-34",
-      "gauge": 22.0,
-      "row_gauge": 30.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 2,
-          "permalink": "female"
-        },
         {
           "id": 3,
           "permalink": "unisex"
         },
         {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
           "id": 10,
           "permalink": "adult"
-        },
-        {
-          "id": 11,
-          "permalink": "oversized"
-        },
-        {
-          "id": 64,
-          "permalink": "ribbed"
-        },
-        {
-          "id": 204,
-          "permalink": "one-piece"
-        },
-        {
-          "id": 211,
-          "permalink": "top-down"
-        },
-        {
-          "id": 257,
-          "permalink": "positive-ease"
         },
         {
           "id": 267,
@@ -455,18 +315,16 @@
           "permalink": "worked-flat"
         },
         {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 301,
-          "permalink": "provisional"
+          "id": 85,
+          "permalink": "hood"
         }
       ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "yardage": 1476.0,
+      "gauge": 17.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 2.5491447,
+      "published": "2024/12/01",
+      "rating_average": 4.6908913,
+      "yardage": 437.0,
       "yarn_weight": {
         "id": 12,
         "name": "Worsted",
@@ -477,80 +335,9 @@
   },
   {
     "data": {
-      "id": 7587042,
-      "name": "Bareneed",
-      "permalink": "bareneed",
-      "gauge": 26.0,
-      "row_gauge": 30.0,
-      "craft": {
-        "id": 2,
-        "name": "Knitting"
-      },
-      "pattern_attributes": [
-        {
-          "id": 10,
-          "permalink": "adult"
-        },
-        {
-          "id": 93,
-          "permalink": "collar"
-        },
-        {
-          "id": 127,
-          "permalink": "raglan-sleeve"
-        },
-        {
-          "id": 181,
-          "permalink": "stranded"
-        },
-        {
-          "id": 204,
-          "permalink": "one-piece"
-        },
-        {
-          "id": 205,
-          "permalink": "seamless"
-        },
-        {
-          "id": 206,
-          "permalink": "short-rows"
-        },
-        {
-          "id": 211,
-          "permalink": "top-down"
-        },
-        {
-          "id": 257,
-          "permalink": "positive-ease"
-        },
-        {
-          "id": 286,
-          "permalink": "in-the-round"
-        },
-        {
-          "id": 295,
-          "permalink": "other-edging"
-        }
-      ],
-      "difficulty_average": 0.0,
-      "published": "2026/12/01",
-      "rating_average": 0.0,
-      "yardage": 1673.0,
-      "yarn_weight": {
-        "id": 5,
-        "name": "Fingering",
-        "ply": "4",
-        "wpi": "14"
-      }
-    }
-  },
-  {
-    "data": {
       "id": 7587030,
       "name": "Dala Go Round",
       "permalink": "dala-go-round",
-      "gauge": 22.0,
-      "row_gauge": 28.0,
       "craft": {
         "id": 2,
         "name": "Knitting"
@@ -633,6 +420,8 @@
           "permalink": "schematic"
         }
       ],
+      "gauge": 22.0,
+      "row_gauge": 28.0,
       "difficulty_average": 0.0,
       "published": "2026/12/01",
       "rating_average": 0.0,
@@ -642,6 +431,5713 @@
         "name": "DK",
         "ply": "8",
         "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7521545,
+      "name": "Sandok Cable Sweater",
+      "permalink": "sandok-cable-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        }
+      ],
+      "gauge": 13.0,
+      "row_gauge": 15.0,
+      "difficulty_average": 4.4074073,
+      "published": "2026/04/01",
+      "rating_average": 4.5333333,
+      "yardage": 1095.0,
+      "yarn_weight": {
+        "id": 6,
+        "name": "Super Bulky",
+        "ply": null,
+        "wpi": "5-6"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587007,
+      "name": "Island Mittens",
+      "permalink": "island-mittens",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 18,
+          "permalink": "fitted"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 32.0,
+      "row_gauge": 42.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 219.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587228,
+      "name": "Luft & Liebe",
+      "permalink": "luft--liebe",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 121,
+          "permalink": "sleeveless"
+        },
+        {
+          "id": 150,
+          "permalink": "straight"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 297,
+          "permalink": "twisted-stitches"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 23.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 5.0,
+      "yardage": 522.0,
+      "yarn_weight": {
+        "id": 4,
+        "name": "Bulky",
+        "ply": "12",
+        "wpi": "7"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587084,
+      "name": "CORNER",
+      "permalink": "corner-8275",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 13,
+          "permalink": "petite"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 21,
+          "permalink": "tall"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 27.0,
+      "difficulty_average": 3.6666667,
+      "published": "2026/12/01",
+      "rating_average": 5.0,
+      "yardage": 775.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587114,
+      "name": "Nurtured Cowl",
+      "permalink": "nurtured-cowl",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 399.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7579798,
+      "name": "Madeline Cardigan",
+      "permalink": "madeline-cardigan-4",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 61,
+          "permalink": "eyelets"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 107,
+          "permalink": "v-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 190,
+          "permalink": "buttonholes"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 278,
+          "permalink": "puffed-sleeve"
+        },
+        {
+          "id": 280,
+          "permalink": "cuffed-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 36.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 2073.0,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7585537,
+      "name": "Sweater No. 34",
+      "permalink": "sweater-no-34",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 301,
+          "permalink": "provisional"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1476.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587268,
+      "name": "Good Company Sweater",
+      "permalink": "good-company-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 15.0,
+      "row_gauge": 20.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1230.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587042,
+      "name": "Bareneed",
+      "permalink": "bareneed",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 295,
+          "permalink": "other-edging"
+        }
+      ],
+      "gauge": 26.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1673.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586980,
+      "name": "The Holy Thread",
+      "permalink": "the-holy-thread",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 242,
+          "permalink": "rectangle"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 25.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 547.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1258283,
+      "name": "Sophie Scarf",
+      "permalink": "sophie-scarf-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 42.0,
+      "difficulty_average": 1.967953,
+      "published": "2022/07/01",
+      "rating_average": 4.824788,
+      "yardage": 101.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 857493,
+      "name": "Oslo Hat",
+      "permalink": "oslo-hat-5",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 23.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 2.4482687,
+      "published": "2018/08/01",
+      "rating_average": 4.7330146,
+      "yardage": 257.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587150,
+      "name": "Dungeon Crawler Carl Beanie",
+      "permalink": "dungeon-crawler-carl-beanie",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 181,
+          "permalink": "stranded"
+        }
+      ],
+      "gauge": 10.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": null,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587186,
+      "name": "Quirky Ribbed Socks",
+      "permalink": "quirky-ribbed-socks",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 32.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 370.0,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587110,
+      "name": "Let’s Ruffle Scarf",
+      "permalink": "lets-ruffle-scarf",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 820.0,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7585554,
+      "name": "Noelle Scarf",
+      "permalink": "noelle-scarf-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": 25.0,
+      "row_gauge": 35.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 842.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587109,
+      "name": "Figgjo",
+      "permalink": "figgjo",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 230,
+          "permalink": "norwegian"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 27.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": null,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7304956,
+      "name": "Cloud Sweater",
+      "permalink": "cloud-sweater-8",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 253,
+          "permalink": "mock-turtleneck"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 17.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 3.0030582,
+      "published": "2024/01/01",
+      "rating_average": 4.7578125,
+      "yardage": 957.0,
+      "yarn_weight": {
+        "id": 4,
+        "name": "Bulky",
+        "ply": "12",
+        "wpi": "7"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586425,
+      "name": "Gertie Gloves",
+      "permalink": "gertie-gloves",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 12,
+          "permalink": "negative-ease"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 300,
+          "permalink": "gusset"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 300.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7572195,
+      "name": "HKAL 2026: Twinkling Twilight Shawl",
+      "permalink": "hkal-2026-twinkling-twilight-shawl",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 44.0,
+      "difficulty_average": 4.076923,
+      "published": "2026/12/01",
+      "rating_average": 4.923077,
+      "yardage": 1650.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7452711,
+      "name": "Green vibes top",
+      "permalink": "green-vibes-top",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 23.0,
+      "row_gauge": 31.0,
+      "difficulty_average": 0.0,
+      "published": "2025/08/01",
+      "rating_average": 0.0,
+      "yardage": 656.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7563979,
+      "name": "DRK Everyday Saddle",
+      "permalink": "drk-everyday-saddle",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 150,
+          "permalink": "straight"
+        },
+        {
+          "id": 200,
+          "permalink": "kitchener"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 283,
+          "permalink": "cropped"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 17.75,
+      "row_gauge": 27.0,
+      "difficulty_average": 2.7777777,
+      "published": "2026/10/01",
+      "rating_average": 4.9444447,
+      "yardage": 755.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7470754,
+      "name": "Spritz (hat)",
+      "permalink": "spritz-hat",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 4,
+          "permalink": "baby"
+        },
+        {
+          "id": 7,
+          "permalink": "toddler"
+        },
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 298,
+          "permalink": "slipped-stitches"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 27.0,
+      "difficulty_average": 3.011111,
+      "published": "2025/10/01",
+      "rating_average": 4.7714286,
+      "yardage": 394.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586764,
+      "name": "Lucky Charm Sweater",
+      "permalink": "lucky-charm-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 94,
+          "permalink": "peterpan"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 33.0,
+      "difficulty_average": 0.0,
+      "published": "2026/10/01",
+      "rating_average": 0.0,
+      "yardage": 1936.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7467169,
+      "name": "Frankie Sweater",
+      "permalink": "frankie-sweater-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 3.0139241,
+      "published": "2025/10/01",
+      "rating_average": 4.716312,
+      "yardage": 1095.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586614,
+      "name": "Snowflake Bookmark",
+      "permalink": "snowflake-bookmark-8",
+      "craft": {
+        "id": 1,
+        "name": "Crochet"
+      },
+      "pattern_attributes": [
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 15.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7489863,
+      "name": "Turn Around the Corner",
+      "permalink": "turn-around-the-corner",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 13,
+          "permalink": "petite"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 17,
+          "permalink": "no-ease"
+        },
+        {
+          "id": 21,
+          "permalink": "tall"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 22.0,
+      "difficulty_average": 4.7868853,
+      "published": "2026/10/01",
+      "rating_average": 4.742424,
+      "yardage": 660.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7471498,
+      "name": "Sailor Slippers",
+      "permalink": "sailor-slippers",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 196,
+          "permalink": "felted"
+        },
+        {
+          "id": 200,
+          "permalink": "kitchener"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        },
+        {
+          "id": 332,
+          "permalink": "captioned-video"
+        }
+      ],
+      "gauge": 15.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 2.6787186,
+      "published": "2025/10/01",
+      "rating_average": 4.7162104,
+      "yardage": 252.0,
+      "yarn_weight": {
+        "id": 6,
+        "name": "Super Bulky",
+        "ply": null,
+        "wpi": "5-6"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586722,
+      "name": "Nótt Sweater",
+      "permalink": "nott-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 0.0,
+      "published": null,
+      "rating_average": 0.0,
+      "yardage": 1969.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586844,
+      "name": "Grafton Cardigan",
+      "permalink": "grafton-cardigan",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 79,
+          "permalink": "patch-pocket"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 136,
+          "permalink": "buttoned"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 226,
+          "permalink": "guernsey"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1100.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587111,
+      "name": "Oopsie Daisy Scarf",
+      "permalink": "oopsie-daisy-scarf-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 200.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1189402,
+      "name": "DRK Everyday Sweater",
+      "permalink": "drk-everyday-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 88,
+          "permalink": "circular-yoke"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 200,
+          "permalink": "kitchener"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 279,
+          "permalink": "bracelet-sleeve"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 2.575431,
+      "published": "2021/11/01",
+      "rating_average": 4.8455286,
+      "yardage": 980.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587155,
+      "name": "Softstripescarf",
+      "permalink": "softstripescarf",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 320,
+          "permalink": "brioche-tuck"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 153.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7509438,
+      "name": "Cabin Pullover",
+      "permalink": "cabin-pullover",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 150,
+          "permalink": "straight"
+        },
+        {
+          "id": 173,
+          "permalink": "modular"
+        },
+        {
+          "id": 184,
+          "permalink": "Intarsia"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 299,
+          "permalink": "three-needle-bind"
+        },
+        {
+          "id": 301,
+          "permalink": "provisional"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 19.0,
+      "row_gauge": 38.0,
+      "difficulty_average": 4.1538463,
+      "published": "2026/03/01",
+      "rating_average": 4.857143,
+      "yardage": 1175.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 990044,
+      "name": "Musselburgh",
+      "permalink": "musselburgh",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 7,
+          "permalink": "toddler"
+        },
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 4,
+          "permalink": "baby"
+        },
+        {
+          "id": 321,
+          "permalink": "low-vision"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 332,
+          "permalink": "captioned-video"
+        }
+      ],
+      "gauge": 6.0,
+      "row_gauge": null,
+      "difficulty_average": 2.5281568,
+      "published": "2019/12/01",
+      "rating_average": 4.8792744,
+      "yardage": 130.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7531540,
+      "name": "Righette sweater",
+      "permalink": "righette-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 269,
+          "permalink": "fairisle"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 23.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 0.0,
+      "published": "2026/05/01",
+      "rating_average": 0.0,
+      "yardage": 1200.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7583913,
+      "name": "Argyle mittens",
+      "permalink": "argyle-mittens-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": 14.0,
+      "row_gauge": 18.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 120.0,
+      "yarn_weight": {
+        "id": 4,
+        "name": "Bulky",
+        "ply": "12",
+        "wpi": "7"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7537039,
+      "name": "Summer dreams",
+      "permalink": "summer-dreams-7",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 0.0,
+      "published": "2026/06/01",
+      "rating_average": 0.0,
+      "yardage": 755.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7574387,
+      "name": "Millie Sweater",
+      "permalink": "millie-sweater-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 253,
+          "permalink": "mock-turtleneck"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 281,
+          "permalink": "funnel-neck"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 283,
+          "permalink": "cropped"
+        }
+      ],
+      "gauge": 14.0,
+      "row_gauge": 21.0,
+      "difficulty_average": 2.25,
+      "published": "2026/11/01",
+      "rating_average": 4.7777777,
+      "yardage": 766.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7414466,
+      "name": "Basic sweater",
+      "permalink": "basic-sweater-11",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2025/03/01",
+      "rating_average": 0.0,
+      "yardage": 984.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7476198,
+      "name": "Roomy Raglan",
+      "permalink": "roomy-raglan",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 279,
+          "permalink": "bracelet-sleeve"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 253,
+          "permalink": "mock-turtleneck"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        }
+      ],
+      "gauge": 14.0,
+      "row_gauge": 22.0,
+      "difficulty_average": 2.4767025,
+      "published": "2025/11/01",
+      "rating_average": 4.8158784,
+      "yardage": 1900.0,
+      "yarn_weight": {
+        "id": 6,
+        "name": "Super Bulky",
+        "ply": null,
+        "wpi": "5-6"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7575126,
+      "name": "Pinicular (Advent Mystery Shawl KAL 2026)",
+      "permalink": "pinicular-advent-mystery-shawl-kal-2026",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 6.0,
+      "row_gauge": 12.0,
+      "difficulty_average": 3.0,
+      "published": "2026/11/01",
+      "rating_average": 4.529412,
+      "yardage": 1100.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586662,
+      "name": "Serendipity Shawl",
+      "permalink": "serendipity-shawl-10",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 63,
+          "permalink": "reversible"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 295,
+          "permalink": "other-edging"
+        }
+      ],
+      "gauge": null,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": null,
+      "yarn_weight": null
+    }
+  },
+  {
+    "data": {
+      "id": 1285522,
+      "name": "Lakes Pullover",
+      "permalink": "lakes-pullover",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 3.2469387,
+      "published": "2022/11/01",
+      "rating_average": 4.847314,
+      "yardage": 1030.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7556081,
+      "name": "Edith Sweater",
+      "permalink": "edith-sweater-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 25.0,
+      "difficulty_average": 4.5972223,
+      "published": "2026/09/01",
+      "rating_average": 4.693333,
+      "yardage": 919.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587164,
+      "name": "Sheep with cute scarf",
+      "permalink": "sheep-with-cute-scarf",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        }
+      ],
+      "gauge": null,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 22.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1186046,
+      "name": "Marjolaine Sweater",
+      "permalink": "marjolaine-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 88,
+          "permalink": "circular-yoke"
+        }
+      ],
+      "gauge": 26.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 4.35,
+      "published": null,
+      "rating_average": 4.76,
+      "yardage": null,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1352501,
+      "name": "Storm Sweater",
+      "permalink": "storm-sweater-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 4.0594172,
+      "published": "2023/08/01",
+      "rating_average": 4.7732067,
+      "yardage": 1294.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 963188,
+      "name": "Votic Hat",
+      "permalink": "votic-hat",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 309,
+          "permalink": "corrugated-ribbing"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 31.0,
+      "row_gauge": 40.0,
+      "difficulty_average": 0.0,
+      "published": "2019/09/01",
+      "rating_average": 0.0,
+      "yardage": 273.0,
+      "yarn_weight": {
+        "id": 13,
+        "name": "Light Fingering",
+        "ply": "3",
+        "wpi": null
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7345961,
+      "name": "Olga Sweater",
+      "permalink": "olga-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 3.3559783,
+      "published": "2024/06/01",
+      "rating_average": 4.756757,
+      "yardage": 995.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586872,
+      "name": "Hollyberry Jacket",
+      "permalink": "hollyberry-jacket",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 109,
+          "permalink": "darts"
+        },
+        {
+          "id": 111,
+          "permalink": "waist"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 129,
+          "permalink": "set-in-sleeve"
+        },
+        {
+          "id": 136,
+          "permalink": "buttoned"
+        },
+        {
+          "id": 137,
+          "permalink": "front-fastening"
+        },
+        {
+          "id": 156,
+          "permalink": "peplum"
+        },
+        {
+          "id": 190,
+          "permalink": "buttonholes"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 266,
+          "permalink": "phototutorial"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 299,
+          "permalink": "three-needle-bind"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1000.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7585363,
+      "name": "The Bunnet",
+      "permalink": "the-bunnet",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 145.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7536024,
+      "name": "Freckle Sweater",
+      "permalink": "freckle-sweater-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 21.0,
+      "difficulty_average": 2.5189874,
+      "published": "2026/06/01",
+      "rating_average": 4.875,
+      "yardage": 1000.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 754478,
+      "name": "Ranunculus",
+      "permalink": "ranunculus-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 88,
+          "permalink": "circular-yoke"
+        },
+        {
+          "id": 91,
+          "permalink": "boat-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 119,
+          "permalink": "short-sleeve"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 278,
+          "permalink": "puffed-sleeve"
+        },
+        {
+          "id": 280,
+          "permalink": "cuffed-sleeve"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        }
+      ],
+      "gauge": 14.0,
+      "row_gauge": 20.0,
+      "difficulty_average": 3.5181975,
+      "published": "2017/06/01",
+      "rating_average": 4.799602,
+      "yardage": 405.0,
+      "yarn_weight": null
+    }
+  },
+  {
+    "data": {
+      "id": 7586812,
+      "name": "Starspiral Beanie",
+      "permalink": "starspiral-beanie",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 63,
+          "permalink": "reversible"
+        },
+        {
+          "id": 164,
+          "permalink": "doubleknit"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        }
+      ],
+      "gauge": 17.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 186.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 819716,
+      "name": "The Shift",
+      "permalink": "the-shift",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 66,
+          "permalink": "stripes"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 141,
+          "permalink": "asymmetric"
+        },
+        {
+          "id": 186,
+          "permalink": "mosaic"
+        },
+        {
+          "id": 189,
+          "permalink": "bias"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 298,
+          "permalink": "slipped-stitches"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 25.0,
+      "row_gauge": 37.0,
+      "difficulty_average": 3.1254194,
+      "published": "2018/03/01",
+      "rating_average": 4.837818,
+      "yardage": 600.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586408,
+      "name": "PWHL Victoire Logo Hat",
+      "permalink": "pwhl-victoire-logo-hat",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 306,
+          "permalink": "other-colorwork"
+        }
+      ],
+      "gauge": 5.0,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": null,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1296810,
+      "name": "The Simple Thing",
+      "permalink": "the-simple-thing",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 200,
+          "permalink": "kitchener"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 2.2152715,
+      "published": "2022/12/01",
+      "rating_average": 4.806338,
+      "yardage": 219.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7437165,
+      "name": "Peach tree",
+      "permalink": "peach-tree-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 2.25,
+      "published": "2025/06/01",
+      "rating_average": 4.0,
+      "yardage": 766.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7477580,
+      "name": "Hannah Sweater V-neck",
+      "permalink": "hannah-sweater-v-neck",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 107,
+          "permalink": "v-neck"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 3.380228,
+      "published": "2025/11/01",
+      "rating_average": 4.6928573,
+      "yardage": 1181.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7509464,
+      "name": "Aldeburgh Sweater",
+      "permalink": "aldeburgh-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 3.409091,
+      "published": "2026/03/01",
+      "rating_average": 4.72,
+      "yardage": 1006.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 710742,
+      "name": "No Frills Sweater",
+      "permalink": "no-frills-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 114,
+          "permalink": "sleeves"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 2.827957,
+      "published": "2016/11/01",
+      "rating_average": 4.6902294,
+      "yardage": 1028.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586888,
+      "name": "Knit Flat Slippers",
+      "permalink": "knit-flat-slippers",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": null,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7321214,
+      "name": "Norma Sweater",
+      "permalink": "norma-sweater-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 253,
+          "permalink": "mock-turtleneck"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        }
+      ],
+      "gauge": 19.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 3.949123,
+      "published": "2024/02/01",
+      "rating_average": 4.42459,
+      "yardage": 875.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7440802,
+      "name": "My Lovely Goose Toy",
+      "permalink": "my-lovely-goose-toy",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 200,
+          "permalink": "kitchener"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 266,
+          "permalink": "phototutorial"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": null,
+      "row_gauge": null,
+      "difficulty_average": 3.4071429,
+      "published": "2025/03/01",
+      "rating_average": 4.84,
+      "yardage": 33.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7487499,
+      "name": "Uma Scarf",
+      "permalink": "uma-scarf-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 39.0,
+      "difficulty_average": 1.9656358,
+      "published": "2025/12/01",
+      "rating_average": 4.660066,
+      "yardage": 241.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7341661,
+      "name": "Lakes V neck Pullover",
+      "permalink": "lakes-v-neck-pullover",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 107,
+          "permalink": "v-neck"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 17.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 3.4856513,
+      "published": "2024/05/01",
+      "rating_average": 4.8185654,
+      "yardage": 960.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 465096,
+      "name": "Phoenix Sunset",
+      "permalink": "phoenix-sunset",
+      "craft": {
+        "id": 1,
+        "name": "Crochet"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 69,
+          "permalink": "ripple"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 168,
+          "permalink": "post-stitch"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 266,
+          "permalink": "phototutorial"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": null,
+      "row_gauge": null,
+      "difficulty_average": 0.0,
+      "published": "2026/08/01",
+      "rating_average": 0.0,
+      "yardage": 380.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587124,
+      "name": "Mushed",
+      "permalink": "mushed",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 63,
+          "permalink": "reversible"
+        },
+        {
+          "id": 85,
+          "permalink": "hood"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 5.0,
+      "row_gauge": 8.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 44.0,
+      "yarn_weight": {
+        "id": 16,
+        "name": "Jumbo",
+        "ply": null,
+        "wpi": "0-4"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587005,
+      "name": "BonBon Sweater",
+      "permalink": "bonbon-sweater-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 61,
+          "permalink": "eyelets"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 23.0,
+      "row_gauge": 30.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 1531.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586929,
+      "name": "Fluffy Loop Sweater (Kids 130 cm)",
+      "permalink": "fluffy-loop-sweater-kids-130-cm",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 25.0,
+      "difficulty_average": 0.0,
+      "published": null,
+      "rating_average": 0.0,
+      "yardage": 738.0,
+      "yarn_weight": {
+        "id": 4,
+        "name": "Bulky",
+        "ply": "12",
+        "wpi": "7"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7512851,
+      "name": "Lakes Jacket",
+      "permalink": "lakes-jacket",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 130,
+          "permalink": "saddle-shoulder"
+        },
+        {
+          "id": 190,
+          "permalink": "buttonholes"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 4.0465117,
+      "published": "2026/03/01",
+      "rating_average": 4.901515,
+      "yardage": 1080.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586256,
+      "name": "Cashmere Mütze",
+      "permalink": "cashmere-mutze",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 31.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 186.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1261294,
+      "name": "Monday Sweater",
+      "permalink": "monday-sweater-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 2,
+          "permalink": "female"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 2.9419036,
+      "published": "2022/08/01",
+      "rating_average": 4.831899,
+      "yardage": 1148.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587281,
+      "name": "Eleni Sweater",
+      "permalink": "eleni-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 13,
+          "permalink": "petite"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 21,
+          "permalink": "tall"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 132,
+          "permalink": "hems"
+        },
+        {
+          "id": 150,
+          "permalink": "straight"
+        },
+        {
+          "id": 201,
+          "permalink": "selvedge"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 266,
+          "permalink": "phototutorial"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 268,
+          "permalink": "video-tutorial"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 295,
+          "permalink": "other-edging"
+        },
+        {
+          "id": 297,
+          "permalink": "twisted-stitches"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        },
+        {
+          "id": 332,
+          "permalink": "captioned-video"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 34.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 2472.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1086078,
+      "name": "Finding Freya",
+      "permalink": "finding-freya",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 12.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2020/11/01",
+      "rating_average": 0.0,
+      "yardage": 310.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1302040,
+      "name": "Zakkuri Cardigan",
+      "permalink": "zakkuri-cardigan",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 127,
+          "permalink": "raglan-sleeve"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 136,
+          "permalink": "buttoned"
+        },
+        {
+          "id": 137,
+          "permalink": "front-fastening"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 26.5,
+      "difficulty_average": 3.5730338,
+      "published": "2023/01/01",
+      "rating_average": 4.8422394,
+      "yardage": 1300.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7455631,
+      "name": "Rosie Sweater",
+      "permalink": "rosie-sweater-4",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": 26.0,
+      "difficulty_average": 5.4929576,
+      "published": "2025/08/01",
+      "rating_average": 4.633333,
+      "yardage": 1345.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 1354987,
+      "name": "Petal Drop Socks",
+      "permalink": "petal-drop-socks",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 23,
+          "permalink": "top-cuff-down"
+        },
+        {
+          "id": 26,
+          "permalink": "heel-flap"
+        },
+        {
+          "id": 62,
+          "permalink": "lace"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        }
+      ],
+      "gauge": 36.0,
+      "row_gauge": 43.0,
+      "difficulty_average": 2.9875,
+      "published": "2023/08/01",
+      "rating_average": 4.9137645,
+      "yardage": 273.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7525144,
+      "name": "The Sigrid Scarf",
+      "permalink": "the-sigrid-scarf",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 9,
+          "permalink": "teen"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 66,
+          "permalink": "stripes"
+        },
+        {
+          "id": 193,
+          "permalink": "icord"
+        },
+        {
+          "id": 225,
+          "permalink": "finnish"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        }
+      ],
+      "gauge": 21.0,
+      "row_gauge": null,
+      "difficulty_average": 1.9056604,
+      "published": "2026/05/01",
+      "rating_average": 4.706422,
+      "yardage": 60.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7554980,
+      "name": "Raven Wall Hanging",
+      "permalink": "raven-wall-hanging",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 164,
+          "permalink": "doubleknit"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 16.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 0.0,
+      "published": "2026/09/01",
+      "rating_average": 0.0,
+      "yardage": 100.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7587154,
+      "name": "Softbriochescarf",
+      "permalink": "softbriochescarf",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 320,
+          "permalink": "brioche-tuck"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 153.0,
+      "yarn_weight": {
+        "id": 11,
+        "name": "DK",
+        "ply": "8",
+        "wpi": "11"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7471600,
+      "name": "Semplicity sweater",
+      "permalink": "semplicity-sweater",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 2,
+          "permalink": "female"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 266,
+          "permalink": "phototutorial"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 24.0,
+      "row_gauge": 31.0,
+      "difficulty_average": 0.0,
+      "published": "2025/10/01",
+      "rating_average": 0.0,
+      "yardage": 766.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7371729,
+      "name": "Dagmar Jacket",
+      "permalink": "dagmar-jacket",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 1,
+          "permalink": "male"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 56,
+          "permalink": "cables"
+        },
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 136,
+          "permalink": "buttoned"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 5.634529,
+      "published": "2024/09/01",
+      "rating_average": 4.732609,
+      "yardage": 1263.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7484601,
+      "name": "Florette Cowl",
+      "permalink": "florette-cowl-2",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 8,
+          "permalink": "child"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 207,
+          "permalink": "sideways"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        }
+      ],
+      "gauge": 18.5,
+      "row_gauge": 34.0,
+      "difficulty_average": 2.2941177,
+      "published": "2025/12/01",
+      "rating_average": 4.7647057,
+      "yardage": 200.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7539934,
+      "name": "Antipodes",
+      "permalink": "antipodes-3",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 97,
+          "permalink": "crew-neck"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 130,
+          "permalink": "saddle-shoulder"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 265,
+          "permalink": "chart"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 27.25,
+      "row_gauge": 34.0,
+      "difficulty_average": 4.96087,
+      "published": "2026/07/01",
+      "rating_average": 4.8421054,
+      "yardage": 1172.0,
+      "yarn_weight": {
+        "id": 5,
+        "name": "Fingering",
+        "ply": "4",
+        "wpi": "14"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 870739,
+      "name": "Nightshift",
+      "permalink": "nightshift",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 70,
+          "permalink": "textured"
+        },
+        {
+          "id": 186,
+          "permalink": "mosaic"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 244,
+          "permalink": "triangle-shaped"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 298,
+          "permalink": "slipped-stitches"
+        },
+        {
+          "id": 310,
+          "permalink": "pattern-recipe"
+        },
+        {
+          "id": 311,
+          "permalink": "stripes-colorwork"
+        },
+        {
+          "id": 189,
+          "permalink": "bias"
+        }
+      ],
+      "gauge": 20.0,
+      "row_gauge": 28.0,
+      "difficulty_average": 2.8294597,
+      "published": "2018/10/01",
+      "rating_average": 4.8561625,
+      "yardage": 900.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586941,
+      "name": "Wintergreen Scarf",
+      "permalink": "wintergreen-scarf",
+      "craft": {
+        "id": 1,
+        "name": "Crochet"
+      },
+      "pattern_attributes": [
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        }
+      ],
+      "gauge": 6.0,
+      "row_gauge": 10.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 800.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7510667,
+      "name": "Zosia Cardigan",
+      "permalink": "zosia-cardigan",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 181,
+          "permalink": "stranded"
+        },
+        {
+          "id": 190,
+          "permalink": "buttonholes"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        }
+      ],
+      "gauge": 17.0,
+      "row_gauge": 24.0,
+      "difficulty_average": 4.793103,
+      "published": "2026/03/01",
+      "rating_average": 4.7272725,
+      "yardage": 1367.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7581405,
+      "name": "BiLL Jacket",
+      "permalink": "bill-jacket",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 11,
+          "permalink": "oversized"
+        },
+        {
+          "id": 93,
+          "permalink": "collar"
+        },
+        {
+          "id": 130,
+          "permalink": "saddle-shoulder"
+        },
+        {
+          "id": 136,
+          "permalink": "buttoned"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 211,
+          "permalink": "top-down"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 293,
+          "permalink": "icord-edging"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        },
+        {
+          "id": 137,
+          "permalink": "front-fastening"
+        }
+      ],
+      "gauge": 12.0,
+      "row_gauge": 17.0,
+      "difficulty_average": 3.6333334,
+      "published": "2026/12/01",
+      "rating_average": 4.9333334,
+      "yardage": 601.0,
+      "yarn_weight": {
+        "id": 4,
+        "name": "Bulky",
+        "ply": "12",
+        "wpi": "7"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 788421,
+      "name": "The Weekender",
+      "permalink": "the-weekender-5",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 91,
+          "permalink": "boat-neck"
+        },
+        {
+          "id": 150,
+          "permalink": "straight"
+        },
+        {
+          "id": 204,
+          "permalink": "one-piece"
+        },
+        {
+          "id": 205,
+          "permalink": "seamless"
+        },
+        {
+          "id": 206,
+          "permalink": "short-rows"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 271,
+          "permalink": "drop-sleeve"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 298,
+          "permalink": "slipped-stitches"
+        },
+        {
+          "id": 299,
+          "permalink": "three-needle-bind"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        },
+        {
+          "id": 3,
+          "permalink": "unisex"
+        },
+        {
+          "id": 14,
+          "permalink": "plus"
+        },
+        {
+          "id": 117,
+          "permalink": "long-sleeve"
+        }
+      ],
+      "gauge": 18.0,
+      "row_gauge": 27.0,
+      "difficulty_average": 3.1065042,
+      "published": "2017/11/01",
+      "rating_average": 4.732291,
+      "yardage": 915.0,
+      "yarn_weight": {
+        "id": 12,
+        "name": "Worsted",
+        "ply": "10",
+        "wpi": "9"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7586375,
+      "name": "The Happy Hippy Mason Jar Cozy",
+      "permalink": "the-happy-hippy-mason-jar-cozy",
+      "craft": {
+        "id": 1,
+        "name": "Crochet"
+      },
+      "pattern_attributes": [
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        }
+      ],
+      "gauge": 13.0,
+      "row_gauge": 7.0,
+      "difficulty_average": 0.0,
+      "published": "2026/12/01",
+      "rating_average": 0.0,
+      "yardage": 55.0,
+      "yarn_weight": {
+        "id": 1,
+        "name": "Aran",
+        "ply": "10",
+        "wpi": "8"
+      }
+    }
+  },
+  {
+    "data": {
+      "id": 7449005,
+      "name": "Miu Top",
+      "permalink": "miu-top",
+      "craft": {
+        "id": 2,
+        "name": "Knitting"
+      },
+      "pattern_attributes": [
+        {
+          "id": 10,
+          "permalink": "adult"
+        },
+        {
+          "id": 12,
+          "permalink": "negative-ease"
+        },
+        {
+          "id": 64,
+          "permalink": "ribbed"
+        },
+        {
+          "id": 86,
+          "permalink": "seamed"
+        },
+        {
+          "id": 91,
+          "permalink": "boat-neck"
+        },
+        {
+          "id": 120,
+          "permalink": "cap-sleeve"
+        },
+        {
+          "id": 141,
+          "permalink": "asymmetric"
+        },
+        {
+          "id": 212,
+          "permalink": "bottom-up"
+        },
+        {
+          "id": 257,
+          "permalink": "positive-ease"
+        },
+        {
+          "id": 267,
+          "permalink": "written-pattern"
+        },
+        {
+          "id": 285,
+          "permalink": "worked-flat"
+        },
+        {
+          "id": 286,
+          "permalink": "in-the-round"
+        },
+        {
+          "id": 318,
+          "permalink": "schematic"
+        }
+      ],
+      "gauge": 22.0,
+      "row_gauge": 32.0,
+      "difficulty_average": 2.4084303,
+      "published": "2025/07/01",
+      "rating_average": 4.6211267,
+      "yardage": 722.0,
+      "yarn_weight": {
+        "id": 10,
+        "name": "Sport",
+        "ply": "5",
+        "wpi": "12"
       }
     }
   }
