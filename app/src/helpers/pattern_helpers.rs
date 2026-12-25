@@ -6,6 +6,10 @@ use crate::{
     structs::pattern::{ApiPatternData, PatternItem, PatternWrapper},
 };
 
+pub fn get_patterns_from_final() -> Vec<PatternItem> {
+    serde_json::from_str(&fs::read_to_string("./src/data/final.json").unwrap()).unwrap()
+}
+
 pub fn parse_patterns_json_to_pattern_item() -> Vec<ApiPatternData> {
     serde_json::from_str::<PatternWrapper>(&fs::read_to_string("./src/data/patterns.json").unwrap())
         .unwrap()
