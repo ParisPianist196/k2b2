@@ -1,22 +1,25 @@
-pub mod errors;
+pub mod clients;
 pub mod helpers;
-pub mod pattern;
-pub mod ravelry_client;
-pub mod transform;
-
+pub mod structs;
+use crate::structs::pattern::{PatternItem, PatternPoint};
 use std::fs;
 
 use nabo::KDTree;
 use tokio;
 
-use crate::{helpers::util::e_fn, pattern::PatternItem, transform::items_to_cloud};
+use crate::helpers::util::e_fn;
 
 #[tokio::main]
 async fn main() -> Result<(), String> {
     // fetch_and_write_patterns().await?;
     let items: Vec<PatternItem> =
         serde_json::from_str(&fs::read_to_string("./src/data/final.json").unwrap()).unwrap();
-    let cloud = items_to_cloud(&items).map_err(e_fn)?;
+
+    let cloud: Vec<PatternPoint> = items
+        .iter()
+        .map(|i| i.to_point())
+        .collect::<Result<Vec<_>, _>>()
+        .map_err(e_fn)?;
     let query_item = &items[20];
     let query = query_item.to_point().map_err(e_fn)?;
 

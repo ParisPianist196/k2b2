@@ -1,9 +1,9 @@
 use std::fs;
 
 use crate::{
+    clients::ravelry_client::RavelryClient,
     helpers::util::e_fn,
-    pattern::{ApiPatternData, PatternItem, PatternWrapper},
-    ravelry_client::RavelryClient,
+    structs::pattern::{ApiPatternData, PatternItem, PatternWrapper},
 };
 
 pub fn parse_patterns_json_to_pattern_item() -> Vec<ApiPatternData> {

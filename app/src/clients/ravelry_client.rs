@@ -1,6 +1,6 @@
-use crate::errors::RavelryError;
 use crate::helpers::attribute_helpers::AttributeWrapper;
-use crate::pattern::{ApiPatternItemWrapper, ApiPatternWrapper, PatternItem};
+use crate::structs::errors::RavelryError;
+use crate::structs::pattern::{ApiPatternItemWrapper, ApiPatternWrapper, PatternItem};
 use futures::{StreamExt, TryStreamExt, stream};
 use reqwest::Client;
 use serde::de::DeserializeOwned;

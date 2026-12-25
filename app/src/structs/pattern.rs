@@ -1,7 +1,7 @@
 use nabo::{NotNan, simple_point::SimplePoint};
 use serde::{Deserialize, Serialize};
 
-use crate::errors::KNNError;
+use crate::structs::errors::KNNError;
 
 #[derive(Debug, Deserialize)]
 pub struct ApiPatternWrapper {
