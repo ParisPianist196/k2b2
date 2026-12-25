@@ -1,3 +1,6 @@
+use std::num::ParseFloatError;
+
+use chrono::ParseError;
 use thiserror::Error;
 
 #[derive(Debug, Error)]
@@ -16,4 +19,10 @@ pub enum RavelryError {
 }
 
 #[derive(Debug, Error)]
-pub enum PatternError {}
+pub enum PatternError {
+    #[error("Date error: {0}")]
+    DateError(#[from] ParseError),
+
+    #[error("Parse Float Error error: {0}")]
+    ParseFloatErr(#[from] ParseFloatError),
+}

@@ -1,9 +1,11 @@
+use chrono::NaiveDateTime;
 use qdrant_client::qdrant::PointStruct;
 use serde::{Deserialize, Serialize};
 
 use crate::structs::errors::PatternError;
 
-pub const VECTOR_SIZE: usize = 336;
+pub const ATTRS_SIZE: usize = 333;
+pub const VECTOR_SIZE: usize = 342;
 
 #[derive(Debug, Deserialize)]
 pub struct ApiPatternWrapper {
@@ -57,14 +59,67 @@ pub struct PatternItem {
 }
 
 impl PatternItem {
+    pub fn get_yarn_weight_val_or_default_as_f32(
+        &self,
+        val: YarnWeightVals,
+    ) -> Result<f32, PatternError> {
+        let default_yarn_weight = YarnWeight {
+            id: 0,
+            name: "".to_string(),
+            ply: None,
+            wpi: None,
+        };
+
+        let yw = self
+            .data
+            .yarn_weight
+            .as_ref()
+            .unwrap_or(&default_yarn_weight);
+
+        Ok(match val {
+            YarnWeightVals::Ply => yw.ply.clone().unwrap_or("0.0".to_string()).parse::<f32>()?,
+            YarnWeightVals::Wpi => {
+                let wpi = yw.wpi.clone().unwrap_or("0.0".to_string());
+
+                let values: Vec<f32> =
+                    wpi.split("-")
+                        .map(|w| w.parse::<f32>())
+                        .collect::<Result<Vec<f32>, _>>()?;
+
+                values.iter().sum::<f32>() / values.len() as f32
+            }
+        })
+    }
+
     pub fn get_vec(&self) -> Result<Vec<f32>, PatternError> {
         let mut data = vec![0.0f32; VECTOR_SIZE];
-        data[0] = self.data.gauge.unwrap_or(0f32);
-        data[1] = self.data.row_gauge.unwrap_or(0f32);
-        data[2] = self.data.craft.id as f32;
 
         for atr in &self.data.pattern_attributes {
             data[atr.id as usize] = 1f32
+        }
+
+        let data_vec = vec![
+            self.data.gauge.unwrap_or(0f32),
+            self.data.row_gauge.unwrap_or(0f32),
+            self.data.craft.id as f32,
+            self.data.difficulty_average.unwrap_or(0f32),
+            // NaiveDateTime::parse_from_str(
+            //     &self
+            //         .data
+            //         .published
+            //         .clone()
+            //         .unwrap_or("1970/01/01".to_string()),
+            //     "%Y/%m/%d",
+            // )?
+            // .and_utc()
+            // .timestamp() as f32,
+            self.data.rating_average.unwrap_or(0f32),
+            self.data.yardage.unwrap_or(0f32),
+            self.get_yarn_weight_val_or_default_as_f32(YarnWeightVals::Ply)?,
+            self.get_yarn_weight_val_or_default_as_f32(YarnWeightVals::Wpi)?,
+        ];
+        for (i, d) in data_vec.iter().enumerate() {
+            data[i + ATTRS_SIZE] = *d;
         }
 
         Ok(data)
@@ -103,4 +158,9 @@ pub struct YarnWeight {
     name: String,
     ply: Option<String>,
     wpi: Option<String>,
+}
+
+pub enum YarnWeightVals {
+    Ply,
+    Wpi,
 }

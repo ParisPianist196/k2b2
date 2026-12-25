@@ -2,7 +2,7 @@ pub mod clients;
 pub mod helpers;
 pub mod structs;
 use crate::{
-    clients::qdrant_client::{COLLECTION, test},
+    clients::qdrant_client::COLLECTION,
     structs::pattern::{PatternItem, VECTOR_SIZE},
 };
 use std::fs;
@@ -24,14 +24,13 @@ async fn main() -> Result<(), String> {
         .build()
         .map_err(e_fn)?;
 
-    // client.delete_collection("test_collection").await.unwrap();
     // client
-    //     .delete_collection("ravelry_collection")
+    //     .delete_collection(COLLECTION)
     //     .await
     //     .unwrap();
     // client
     //     .create_collection(
-    //         CreateCollectionBuilder::new("ravelry_collection")
+    //         CreateCollectionBuilder::new(COLLECTION)
     //             .vectors_config(VectorParamsBuilder::new(VECTOR_SIZE as u64, Distance::Dot)),
     //     )
     //     .await
@@ -47,7 +46,7 @@ async fn main() -> Result<(), String> {
     //     .map_err(e_fn)?;
 
     // let response = client
-    //     .upsert_points(UpsertPointsBuilder::new("ravelry_collection", points).wait(true))
+    //     .upsert_points(UpsertPointsBuilder::new(COLLECTION, points).wait(true))
     //     .await
     //     .map_err(e_fn);
 
