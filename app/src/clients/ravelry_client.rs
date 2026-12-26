@@ -117,8 +117,6 @@ impl RavelryClient {
         let response = response.error_for_status()?;
 
         let body = response.text().await?;
-        println!("API response body: {}", body);
-
         let item = serde_json::from_str::<T>(&body)?;
 
         Ok(item)

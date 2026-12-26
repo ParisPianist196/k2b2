@@ -10,7 +10,7 @@ use qdrant_client::{
     Qdrant,
     qdrant::{
         Condition, Filter, GetPointsBuilder, PointStruct, QueryPointsBuilder, UpsertPointsBuilder,
-        value::Kind, vectors::VectorsOptions,
+        value::Kind, vector_output::Vector, vectors::VectorsOptions,
     },
 };
 use serde::{Deserialize, Serialize};
@@ -66,6 +66,7 @@ async fn recommendations(
     Path(permalink): Path<String>,
     State(state): State<Arc<AppState>>,
 ) -> Result<Json<Vec<ApiPatternData>>, StatusCode> {
+    dbg!(&permalink);
     let search_result = state
         .qdrant_client
         .query(
@@ -81,9 +82,11 @@ async fn recommendations(
         .map_err(e_status_fn)?;
 
     let mut items: Vec<ApiPatternData> = vec![];
-    let mut point_vec: Vec<f32>;
+    let point_vec: Vec<f32>;
 
+    dbg!(&search_result);
     if search_result.result.is_empty() {
+        dbg!("Not found, fetching from ravelry and upserting");
         let pattern_wrapper = &state
             .ravelry_client
             .search_for_pattern_by_permalink(permalink)
@@ -98,26 +101,37 @@ async fn recommendations(
         let point = pattern.to_qdrant_point().map_err(e_status_fn)?;
 
         // vectorize and upsert
-        state
+        let response = state
             .qdrant_client
             .upsert_points(UpsertPointsBuilder::new(COLLECTION, vec![point]).wait(true))
             .await
             .map_err(e_status_fn)?;
 
+        dbg!(response);
+
         point_vec = pattern.get_vec().map_err(e_status_fn)?
     } else {
+        dbg!(" found, getting from qdrant");
+
         let id = search_result.result[0].get("id").as_str().unwrap();
 
         let point = &state
             .qdrant_client
-            .get_points(GetPointsBuilder::new(
-                COLLECTION,
-                vec![id.parse::<u64>().map_err(e_status_fn)?.into()],
-            ))
+            .get_points(
+                GetPointsBuilder::new(
+                    COLLECTION,
+                    vec![id.parse::<u64>().map_err(e_status_fn)?.into()],
+                )
+                .with_vectors(true),
+            )
             .await
             .map_err(e_status_fn)?
             .result[0];
-        let vec = &point.vectors.unwrap().get_vector().as_ref().unwrap();
+
+        point_vec = match &point.vectors.as_ref().unwrap().get_vector().unwrap() {
+            Vector::Dense(v) => v.data.clone(),
+            _ => return Err(StatusCode::BAD_REQUEST.into()),
+        };
     }
 
     let search_result = &state
