@@ -1,6 +1,8 @@
 use std::{env::VarError, num::ParseFloatError};
 
 use chrono::ParseError;
+use qdrant_client::QdrantError;
+use reqwest::StatusCode;
 use thiserror::Error;
 
 #[derive(Debug, Error)]
@@ -31,4 +33,7 @@ pub enum PatternError {
 pub enum RoutesError {
     #[error("Unable to get env var: {0}")]
     EnvVarError(#[from] VarError),
+
+    #[error("Error in qdrant call: {0}")]
+    QdrantRouteError(#[from] QdrantError),
 }

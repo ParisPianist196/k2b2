@@ -3,10 +3,10 @@ use std::fs;
 use crate::{
     clients::ravelry_client::RavelryClient,
     helpers::util::e_fn,
-    structs::pattern::{ApiPatternData, PatternItem, PatternWrapper},
+    structs::pattern::{ApiPatternData, PatternWrapper},
 };
 
-pub fn get_patterns_from_final() -> Vec<PatternItem> {
+pub fn get_patterns_from_final() -> Vec<ApiPatternData> {
     serde_json::from_str(&fs::read_to_string("./src/data/final.json").unwrap()).unwrap()
 }
 
@@ -19,7 +19,7 @@ pub fn parse_patterns_json_to_pattern_item() -> Vec<ApiPatternData> {
 async fn fetch_n_most_popular_patterns_from_api(
     n: usize,
     r_client: &RavelryClient,
-) -> Result<Vec<PatternItem>, String> {
+) -> Result<Vec<ApiPatternData>, String> {
     let pattern_list = r_client.get_patterns(n).await.map_err(e_fn)?;
     r_client
         .get_patterns_by_id_from_api(pattern_list)
@@ -27,7 +27,7 @@ async fn fetch_n_most_popular_patterns_from_api(
         .map_err(e_fn)
 }
 
-pub fn write_patterns_to_final_json(items: Vec<PatternItem>) {
+pub fn write_patterns_to_final_json(items: Vec<ApiPatternData>) {
     fs::write(
         "./src/data/final.json",
         &&serde_json::to_string_pretty(&items).unwrap(),

@@ -35,29 +35,24 @@ pub struct PatternWrapper {
     pub patterns: Vec<ApiPatternData>,
 }
 
-#[derive(Debug, Deserialize, Serialize, Clone)]
+#[derive(Debug, Deserialize, Serialize, Clone, Default)]
 pub struct ApiPatternData {
-    pub id: u32,
+    pub id: u64,
     pub name: String,
     pub permalink: String,
-    craft: Craft,
-    pattern_attributes: Vec<Attribute>,
+    pub craft: Option<Craft>,
+    pub pattern_attributes: Vec<Attribute>,
 
-    gauge: Option<f32>,
-    row_gauge: Option<f32>,
-    difficulty_average: Option<f32>,
-    published: Option<String>,
-    rating_average: Option<f32>,
-    yardage: Option<f32>,
-    yarn_weight: Option<YarnWeight>,
+    pub gauge: Option<f32>,
+    pub row_gauge: Option<f32>,
+    pub difficulty_average: Option<f32>,
+    pub published: Option<String>,
+    pub rating_average: Option<f32>,
+    pub yardage: Option<f32>,
+    pub yarn_weight: Option<YarnWeight>,
 }
 
-#[derive(Debug, Deserialize, Serialize)]
-pub struct PatternItem {
-    pub data: ApiPatternData,
-}
-
-impl PatternItem {
+impl ApiPatternData {
     pub fn get_yarn_weight_val_or_default_as_f32(
         &self,
         val: YarnWeightVals,
@@ -69,11 +64,7 @@ impl PatternItem {
             wpi: None,
         };
 
-        let yw = self
-            .data
-            .yarn_weight
-            .as_ref()
-            .unwrap_or(&default_yarn_weight);
+        let yw = self.yarn_weight.as_ref().unwrap_or(&default_yarn_weight);
 
         Ok(match val {
             YarnWeightVals::Ply => yw.ply.clone().unwrap_or("0.0".to_string()).parse::<f32>()?,
@@ -93,18 +84,18 @@ impl PatternItem {
     pub fn get_vec(&self) -> Result<Vec<f32>, PatternError> {
         let mut data = vec![0.0f32; VECTOR_SIZE];
 
-        for atr in &self.data.pattern_attributes {
+        for atr in &self.pattern_attributes {
             data[atr.id as usize] = 1f32
         }
 
         let data_vec = vec![
-            self.data.gauge.unwrap_or(0f32),
-            self.data.row_gauge.unwrap_or(0f32),
-            self.data.craft.id as f32,
-            self.data.difficulty_average.unwrap_or(0f32),
+            self.gauge.unwrap_or(0f32),
+            self.row_gauge.unwrap_or(0f32),
+            self.craft.as_ref().unwrap().id as f32,
+            self.difficulty_average.unwrap_or(0f32),
             // NaiveDateTime::parse_from_str(
             //     &self
-            //         .data
+            //
             //         .published
             //         .clone()
             //         .unwrap_or("1970/01/01".to_string()),
@@ -112,8 +103,8 @@ impl PatternItem {
             // )?
             // .and_utc()
             // .timestamp() as f32,
-            self.data.rating_average.unwrap_or(0f32),
-            self.data.yardage.unwrap_or(0f32),
+            self.rating_average.unwrap_or(0f32),
+            self.yardage.unwrap_or(0f32),
             self.get_yarn_weight_val_or_default_as_f32(YarnWeightVals::Ply)?,
             self.get_yarn_weight_val_or_default_as_f32(YarnWeightVals::Wpi)?,
         ];
@@ -126,9 +117,13 @@ impl PatternItem {
 
     pub fn to_qdrant_point(&self) -> Result<PointStruct, PatternError> {
         Ok(PointStruct::new(
-            self.data.id as u64,
+            self.id as u64,
             self.get_vec()?,
-            [("name", self.data.name.clone().into())],
+            [
+                ("name", self.name.clone().into()),
+                ("permalink", self.permalink.clone().into()),
+                ("id", self.id.clone().to_string().into()),
+            ],
         ))
     }
 }

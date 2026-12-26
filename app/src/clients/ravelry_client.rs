@@ -1,6 +1,6 @@
 use crate::helpers::attribute_helpers::AttributeWrapper;
 use crate::structs::errors::RavelryError;
-use crate::structs::pattern::{ApiPatternItemWrapper, ApiPatternWrapper, PatternItem};
+use crate::structs::pattern::{ApiPatternData, ApiPatternItemWrapper, ApiPatternWrapper};
 use futures::{StreamExt, TryStreamExt, stream};
 use reqwest::Client;
 use serde::de::DeserializeOwned;
@@ -33,6 +33,17 @@ impl RavelryClient {
         })
     }
 
+    pub async fn search_for_pattern_by_permalink(
+        &self,
+        permalink: String,
+    ) -> Result<ApiPatternWrapper, RavelryError> {
+        let params = Some(vec![("page_size", "1"), ("query", &permalink)]);
+        let pattern = self
+            .get_from_api(self.base_url.clone() + &self.pattern_endpoint, params)
+            .await?;
+        Ok(pattern)
+    }
+
     pub fn read_pattern_list_from_file() -> Result<String, RavelryError> {
         Ok(fs::read_to_string("./src/data/patterns.json")?)
     }
@@ -40,12 +51,12 @@ impl RavelryClient {
     pub async fn get_patterns_by_id_from_api(
         &self,
         pattern_list: ApiPatternWrapper,
-    ) -> Result<Vec<PatternItem>, RavelryError> {
+    ) -> Result<Vec<ApiPatternData>, RavelryError> {
         Ok(stream::iter(pattern_list.patterns)
             .map(|item| async move {
                 let data = self.get_pattern(item.id).await?;
 
-                Ok::<PatternItem, RavelryError>(PatternItem { data: data.pattern })
+                Ok::<ApiPatternData, RavelryError>(ApiPatternData { ..data.pattern })
             })
             .buffer_unordered(10)
             .try_collect::<Vec<_>>()
