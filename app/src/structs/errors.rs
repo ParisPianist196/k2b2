@@ -2,7 +2,6 @@ use std::{env::VarError, num::ParseFloatError};
 
 use chrono::ParseError;
 use qdrant_client::QdrantError;
-use reqwest::StatusCode;
 use thiserror::Error;
 
 #[derive(Debug, Error)]

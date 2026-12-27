@@ -4,27 +4,23 @@ use axum::{
     Json, Router,
     extract::{Path, State},
     http::StatusCode,
-    routing::{get, post},
+    routing::get,
 };
 use qdrant_client::{
     Qdrant,
     qdrant::{
-        Condition, Filter, GetPointsBuilder, PointStruct, QueryPointsBuilder, UpsertPointsBuilder,
-        value::Kind, vector_output::Vector, vectors::VectorsOptions,
+        Condition, Filter, GetPointsBuilder, QueryPointsBuilder, UpsertPointsBuilder,
+        vector_output::Vector,
     },
 };
-use serde::{Deserialize, Serialize};
 
 use crate::{
-    clients::ravelry_client::{self, RavelryClient},
+    clients::ravelry_client::RavelryClient,
     helpers::{
         qdrant_helpers::{COLLECTION, N_RETRIEVE},
         util::e_status_fn,
     },
-    structs::{
-        errors::RoutesError,
-        pattern::{ApiPatternData, ApiPatternItemWrapper},
-    },
+    structs::{errors::RoutesError, pattern::ApiPatternData},
 };
 
 pub struct RoutesClient {
@@ -66,7 +62,6 @@ async fn recommendations(
     Path(permalink): Path<String>,
     State(state): State<Arc<AppState>>,
 ) -> Result<Json<Vec<ApiPatternData>>, StatusCode> {
-    dbg!(&permalink);
     let search_result = state
         .qdrant_client
         .query(
@@ -84,7 +79,6 @@ async fn recommendations(
     let mut items: Vec<ApiPatternData> = vec![];
     let point_vec: Vec<f32>;
 
-    dbg!(&search_result);
     if search_result.result.is_empty() {
         dbg!("Not found, fetching from ravelry and upserting");
         let pattern_wrapper = &state
@@ -98,16 +92,15 @@ async fn recommendations(
             .await
             .map_err(e_status_fn)?
             .pattern;
+
         let point = pattern.to_qdrant_point().map_err(e_status_fn)?;
 
         // vectorize and upsert
-        let response = state
+        state
             .qdrant_client
             .upsert_points(UpsertPointsBuilder::new(COLLECTION, vec![point]).wait(true))
             .await
             .map_err(e_status_fn)?;
-
-        dbg!(response);
 
         point_vec = pattern.get_vec().map_err(e_status_fn)?
     } else {
